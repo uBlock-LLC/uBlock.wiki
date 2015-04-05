@@ -34,4 +34,3 @@
 - [Various videos showing side by side comparison of the load speed of complex sites](https://github.com/chrisaljoudi/uBlock/wiki/Various-videos-showing-side-by-side-comparison-of-the-load-speed-of-complex-sites)
 - [What uBlock can and can not (currently) do](https://github.com/chrisaljoudi/uBlock/wiki/What-uBlock-can-and-can-not-(currently)-do)
 - [Forks and "forks" of uBlock](https://github.com/chrisaljoudi/uBlock/wiki/Forks-and-%22forks%22-of-uBlock)
-- [Why don't you accept donations?](https://github.com/chrisaljoudi/uBlock/wiki/Why-don't-you-accept-donations%3F)
