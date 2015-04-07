@@ -1,10 +1,10 @@
-[Back to "Dynamic-filtering"](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)
+[Back to "Dynamic-filtering"](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering)
 
 ***
 
-Dynamic filtering pane ([available only to advanced users](https://github.com/gorhill/uBlock/wiki/Advanced-user-features)):
+Dynamic filtering pane ([available only to advanced users](https://github.com/chrisaljoudi/uBlock/wiki/Advanced-user-features)):
 
-![figure 1](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-01.png)
+![figure 1](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-01.png)
 
 ***
 
@@ -16,7 +16,7 @@ _Static filtering_ refers to the filters which comes from the filter lists, i.e.
 
 **First column**: what is to be dynamically filtered:
 
-![figure 2](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-02.png)
+![figure 2](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-02.png)
 
 As you can see, you can create dynamic filtering rules for object types, or hostnames according to their origin.
 
@@ -26,11 +26,11 @@ In bold, domain names. Domain names are hostnames, but hostnames are not necessa
 
 **Second column**: **_global_** dynamic filtering rules, i.e. whatever rule appears in this column applies everywhere, on _all_ sites:
 
-![figure 3](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-03.png)
+![figure 3](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-03.png)
 
 **Third column**: **_local_** dynamic filtering rules, i.e. whatever rule appears in this column applies to the _current_ site only:
 
-![figure 4](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-04.png)
+![figure 4](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-04.png)
 
 The cells in the third column gives an overview of how many requests were blocked/allowed:
 
@@ -43,7 +43,7 @@ So there are **global** dynamic filtering rules, and **local** dynamic filtering
 
 Sensible security- and privacy-wise: blocking all 3rd-party frames by default everywhere: 
 
-![figure 5](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-05.png)
+![figure 5](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-05.png)
 
 ***
 
@@ -55,7 +55,7 @@ Sensible security- and privacy-wise: blocking all 3rd-party frames by default ev
 
 All embedded 3rd-party frames were blocked on the page. Good. However it appears there was an embedded Youtube video in the article:
 
-![figure 6](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-06.png)
+![figure 6](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-06.png)
 
 If you want to block all 3rd-party frames by default, except for embedded Youtube videos on that particular site, two solutions.
 
@@ -63,7 +63,7 @@ If you want to block all 3rd-party frames by default, except for embedded Youtub
 
 Create a local  _noop_ rule for 3rd-party frames:
 
-![figure 7](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-07.png)
+![figure 7](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-07.png)
 
 It works, the embedded Youtube video can now be played.
 
@@ -73,7 +73,7 @@ However the above rule would result in all 3rd-party frames on the site to be un
 
 Create a local _noop_ rule for `youtube.com`:
 
-![figure 8](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-08.png)
+![figure 8](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-08.png)
 
 This will prevent dynamic filtering rules to apply to anything from `youtube.com`, but only on that site.
 
@@ -89,7 +89,7 @@ What if you want to block 3rd-party frames everywhere by default, but want whate
 
 It is just a matter of creating a global _noop_ rule for `youtube.com`:
 
-![figure 9](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-09.png)
+![figure 9](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-09.png)
 
 Which means: do not apply any dynamically filtering rule to `youtube.com` by default (i.e. everywhere).
 
@@ -105,7 +105,7 @@ In other words: **More specific dynamic filtering rules override less specific o
 
 All dynamic rules are temporary by default: Click the padlock if you want to persist the ruleset for a specific web site.
 
-![figure 12](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-12.png)
+![figure 12](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-12.png)
 
 - The padlock will be visible **if and only if** there is at least one temporary rule in the pane
 - This is really the optimal way to use dynamic filtering, as using this feature is often a matter of trial and error
@@ -120,13 +120,13 @@ The dynamic filtering _allow_ rule is most useful to un-break sites broken by so
 
 [Someone found out](https://twitter.com/r3volution11/status/549584186320117760) Boldchat site was broken when using uBlock:
 
-![figure 10](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-10.png)
+![figure 10](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-10.png)
 
 The content of the dynamic filtering pane makes it clear that there is a static filter somewhere blocking network requests to `boldchat.com`. Turned out there was static filter `boldchat.com` in _"Peter Lowe's Ad Server"_ list.
 
 Using a local  _allow_ dynamic filtering rule fixes the breakage:
 
-![figure 11](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/df-qg-11.png)
+![figure 11](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-11.png)
 
 It is easier for a user to point-and-click for a quick fix then to actually craft an exception static filter like `@@||boldchat.com$~third-party` and force a reload of all static filters (big memory churning).
 
@@ -139,4 +139,4 @@ Typically, use only narrow _allow_ dynamic filtering rules to un-break sites. As
 
 ***
 
-More: [Take control of your privacy in your own hands](https://github.com/gorhill/uBlock/issues/433#issuecomment-68488686) (will move this here eventually, I need a break)
+More: [Take control of your privacy in your own hands](https://github.com/chrisaljoudi/uBlock/issues/433#issuecomment-68488686) (will move this here eventually, I need a break)

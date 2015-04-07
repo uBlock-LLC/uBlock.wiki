@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-5.png" /><br><sup>1st-party scripts blocked for the current site only.</sup></p>
+<p align="center"><img src="https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/dynamic-filtering-5.png" /><br><sup>1st-party scripts blocked for the current site only.</sup></p>
 
 ### Example 1
 

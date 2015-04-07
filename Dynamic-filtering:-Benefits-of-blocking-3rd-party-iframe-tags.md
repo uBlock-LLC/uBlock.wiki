@@ -2,7 +2,7 @@
 
 ***
 
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-7.png" /><br><sup>3rd-party &lt;iframe&gt; tags blocked by default for all sites.</sup></p>
+<p align="center"><img src="https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/dynamic-filtering-7.png" /><br><sup>3rd-party &lt;iframe&gt; tags blocked by default for all sites.</sup></p>
 
 ### Malware protection
 
@@ -20,7 +20,7 @@ Using 3rd-party-sourced `<iframe>` to inject exploit on a user's computer is qui
 - [_"willysy.com Mass Injection ongoing, over 8 million infected pages, targets osCommerce sites"_](http://blog.armorize.com/2011/07/willysycom-mass-injection-ongoing.html)
 - And so on.
 
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-9.png" /><br><sub><a href="http://www.volexity.com/blog/?p=33">"Compromised Pro-Democratic Hong Kong Websites"</a>, volexity.com.</sub><br><sup>µBlock shown just as a reminder on how to block 3rd-party &lt;iframe&gt; tags.</sup></p>
+<p align="center"><img src="https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/dynamic-filtering-9.png" /><br><sub><a href="http://www.volexity.com/blog/?p=33">"Compromised Pro-Democratic Hong Kong Websites"</a>, volexity.com.</sub><br><sup>µBlock shown just as a reminder on how to block 3rd-party &lt;iframe&gt; tags.</sup></p>
 
 Simply blocking 3rd-party `<iframe>` by default foils such exploit.
 
@@ -28,7 +28,7 @@ In the above case, blocking 3rd-party scripts would have been even better, as th
 
 Ultimately, if a site breaks because it really does need legitimate 3rd-party `<iframe>`, then un-blocking `<iframe>` for a specific site is only one click away:
 
-<p align="center"><img src="https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/dynamic-filtering-8.png" /><br><sup>3rd-party &lt;iframe&gt; tags blocked by default for all sites,<br><b>except</b> for the current site (this was for github.com).</sup></p>
+<p align="center"><img src="https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/dynamic-filtering-8.png" /><br><sup>3rd-party &lt;iframe&gt; tags blocked by default for all sites,<br><b>except</b> for the current site (this was for github.com).</sup></p>
 
 ### Tracking protection
 

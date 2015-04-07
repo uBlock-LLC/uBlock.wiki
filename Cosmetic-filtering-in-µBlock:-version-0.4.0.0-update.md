@@ -16,16 +16,16 @@ Still, entity-based filters are not a solution for the vast majority of generic 
 
 Version 0.4.0.0 introduces a cache mechanism for cosmetic filters. All generic filters which are picked as relevant will be remembered the first time they are encountered, and injected early in subsequent visits of pages with the same hostname. This brings µBlock much closer to ABP by the way web page behaves, while preserving the highly efficient approach of injecting only a handful of generic cosmetic filters on a web page.
 
-Benchmarking heavy sites (such as `si.com` which I use as a reference benchmark for development purpose to find performance hot spots in the cosmetic filtering code) ~~suggests~~ I confirm that with version 0.4.0.0, web page will load even more efficiently than before ([changes in version 0.3.2.2](https://github.com/gorhill/uBlock/releases/tag/0.3.2.2) also probably contribute to this), despite the added overhead of caching. This caching mechanism will increase the memory footprint of µBlock, but only marginally from what I've seen.
+Benchmarking heavy sites (such as `si.com` which I use as a reference benchmark for development purpose to find performance hot spots in the cosmetic filtering code) ~~suggests~~ I confirm that with version 0.4.0.0, web page will load even more efficiently than before ([changes in version 0.3.2.2](https://github.com/chrisaljoudi/uBlock/releases/tag/0.3.2.2) also probably contribute to this), despite the added overhead of caching. This caching mechanism will increase the memory footprint of µBlock, but only marginally from what I've seen.
 
 This is the result of profiling `www.si.com` -- page loaded 10 times, hence timing values must be divided by ten to obtain per-page timings:
 
 ##### µBlock 0.3.0.0:
 
-![µBlock 0.3.0.0](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/profiling-cosmetic-filters-v0.3.png)
+![µBlock 0.3.0.0](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/profiling-cosmetic-filters-v0.3.png)
 
 ##### µBlock 0.4.0.0:
 
-![µBlock 0.4.0.0](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/profiling-cosmetic-filters-v0.4.png)
+![µBlock 0.4.0.0](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/profiling-cosmetic-filters-v0.4.png)
 
 While at it, I decided to make use of this caching mechanism to also take care of hiding HTML elements linked to blocked net requests, such that elements which are destined to have their net request blocked will be hidden even before their net request is fired in the browser.

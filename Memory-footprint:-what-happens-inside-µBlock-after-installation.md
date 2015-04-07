@@ -1,1 +1,1 @@
-Moved to <https://github.com/gorhill/uBlock/wiki/Memory-footprint:-what-happens-inside-uBlock-after-installation>.
+Moved to <https://github.com/chrisaljoudi/uBlock/wiki/Memory-footprint:-what-happens-inside-uBlock-after-installation>.

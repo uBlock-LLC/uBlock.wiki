@@ -13,16 +13,16 @@ memory of [Adblock Plus](https://adblockplus.org/) ("ABP"), which is itself much
 
 uBlock is its own thing, it doesn't try to be Adblock Plus or any other.
 
-The `$document` filter option is not supported, see [issue #405](https://github.com/gorhill/uBlock/issues/405). At time of writing, I see 10 such filters in _EasyList_.
+The `$document` filter option is not supported, see [issue #405](https://github.com/chrisaljoudi/uBlock/issues/405). At time of writing, I see 10 such filters in _EasyList_.
 
 **Read carefully:** Not supporting `$document` filter option has absolutely **nothing** to do with uBlock being more efficient than ABP. It's a principle thing: the purpose of the `$document` filter option is to disable a blocker on a specific site. I do not want uBlock to submit itself to 3rd-party filter lists for when it should completely disable it self.
 
 #### "ABP has all the features uBlock has!"
 No. uBlock currently offers you more:
 
-- [Extends the filter syntax](https://github.com/gorhill/uBlock/wiki/Filter-syntax-extensions).
-- [Local mirroring](https://github.com/gorhill/uBlock/wiki/Experimental-features#privacy-exposure-reduction-local-mirroring), a currently experimental but promising feature.
-- [Dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering), the ability to point-and-click to filter on/off `script` and `iframe` tags, on a 1st- or 3rd-party basis. I consider this to be a [key feature](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering---examples) of uBlock.
+- [Extends the filter syntax](https://github.com/chrisaljoudi/uBlock/wiki/Filter-syntax-extensions).
+- [Local mirroring](https://github.com/chrisaljoudi/uBlock/wiki/Experimental-features#privacy-exposure-reduction-local-mirroring), a currently experimental but promising feature.
+- [Dynamic filtering](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering), the ability to point-and-click to filter on/off `script` and `iframe` tags, on a 1st- or 3rd-party basis. I consider this to be a [key feature](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering---examples) of uBlock.
 - Element picker is more modern.
 - Let you select most common filter lists out of the box, without the need to import them first.
 - Supports hosts files (hostnames are translated into the equivalent of `||www.example.com^`).
@@ -40,4 +40,4 @@ Regarding CPU footprint, I don't know, I didn't measure yet (maybe I will), but 
 Keep in mind that uBlock, like ABP, Adguard, and some others allows users to enter their own filters, something not possible with Ghostery or Disconnect.
 
 There are also other differences, or similarities: uBlock, _Disconnect_
-and ABP are licensed under [GPL](http://en.wikipedia.org/wiki/GNU_General_Public_License). Also, there is [this](https://github.com/gorhill/uBlock/wiki/uBlock-and-others:-Blocking-ads,-trackers,-malwares).
+and ABP are licensed under [GPL](http://en.wikipedia.org/wiki/GNU_General_Public_License). Also, there is [this](https://github.com/chrisaljoudi/uBlock/wiki/uBlock-and-others:-Blocking-ads,-trackers,-malwares).

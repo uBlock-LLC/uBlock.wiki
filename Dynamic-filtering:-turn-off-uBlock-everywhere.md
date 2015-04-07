@@ -1,8 +1,8 @@
-[Back to "Dynamic-filtering"](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)
+[Back to "Dynamic-filtering"](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering)
 
 ***
 
-The ability to turned off uBlock everywhere has been requested many times: [#40](https://github.com/gorhill/uBlock/issues/40), [#403](https://github.com/gorhill/uBlock/issues/403).
+The ability to turned off uBlock everywhere has been requested many times: [#40](https://github.com/chrisaljoudi/uBlock/issues/40), [#403](https://github.com/chrisaljoudi/uBlock/issues/403).
 
 I wasn't really planning to provide this functionality as I fail to see why it should be implemented in uBlock when the browsers themselves offer this ability through the disabling of extensions.
 

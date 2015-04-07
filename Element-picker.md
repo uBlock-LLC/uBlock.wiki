@@ -2,7 +2,7 @@ The element picker's purpose is to assist the user in the creation of network or
 
 If there is an element on a web page you wish to remove forever, open the extension's popup menu, and click the small ["eye-dropper" icon](http://fontawesome.io/icon/eyedropper/). You will enter the interactive element picker-mode.
 
-![Element picker](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/ss-element-picker.png)
+![Element picker](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/ss-element-picker.png)
 
 Once in element-picker mode, you have to point and click on the element you wish to remove.
 

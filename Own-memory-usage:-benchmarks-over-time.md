@@ -1,4 +1,4 @@
-Just a place for me to keep track of comparative memory usage over time. Screenshot before/after [reference benchmark](https://github.com/gorhill/uBlock/wiki/Reference-benchmark). Great care taken to ensure memory was garbage collected before screenshots taken. To force memory garbage collection, browser left on idle for more than 1 minute, then dev console of each extension opened, _Timeline_ tab, then clicked twice on the trash can icon.
+Just a place for me to keep track of comparative memory usage over time. Screenshot before/after [reference benchmark](https://github.com/chrisaljoudi/uBlock/wiki/Reference-benchmark). Great care taken to ensure memory was garbage collected before screenshots taken. To force memory garbage collection, browser left on idle for more than 1 minute, then dev console of each extension opened, _Timeline_ tab, then clicked twice on the trash can icon.
 
 ### 23 December 2014
 
@@ -9,10 +9,10 @@ Just a place for me to keep track of comparative memory usage over time. Screens
 - Adguard AdBlocker 1.0.3.8
 
 Before benchmark started:<br>
-![before](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/mem-usage-20141223-before.png)
+![before](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/benchmarks/mem-usage-20141223-before.png)
 
 After benchmark completed:<br>
-![after](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/mem-usage-20141223-after.png)
+![after](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/benchmarks/mem-usage-20141223-after.png)
 
 Observations during benchmark:
 - ABP/AdBlock/Adguard are CPU intensive. Whereas uBlock consistently show at most low-single digit CPU usage, other blockers are most often showing double-digit CPU usage, and sometimes in the high double-digit range.
@@ -39,10 +39,10 @@ Notes:
 - Disconnect 5.18.15
 
 Before benchmark started:<br>
-![before](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/mem-usage-20140918-before.png)
+![before](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/benchmarks/mem-usage-20140918-before.png)
 
 After benchmark completed:<br>
-![after](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/mem-usage-20140918-after.png)
+![after](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/benchmarks/mem-usage-20140918-after.png)
 
 Observations during benchmark:
 - AdBlock is *very* CPU intensive. Adblock Plus also, although to a lesser degree compared to AdBlock.

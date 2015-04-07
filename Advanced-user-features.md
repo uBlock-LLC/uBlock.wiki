@@ -17,7 +17,7 @@ Advanced user mode can be enabled from the _Settings_ tab in uBlock's dashboard.
 
 If you think the documentation needs more work, you are more than welcome to contribute. Look for the grey <kbd>Edit</kbd> button on any wiki page — here's what it looks like: ![Edit button](http://i.imgur.com/RElN8kr.png)
 
-If you don't see this button, you can [suggest your edit on the issue tracker](https://github.com/gorhill/uBlock/issues) instead.
+If you don't see this button, you can [suggest your edit on the issue tracker](https://github.com/chrisaljoudi/uBlock/issues) instead.
 
 ## Differences
 
@@ -27,7 +27,7 @@ Tool tips are useful for novice users, but can become annoying to advanced users
 
 ### Dynamic filtering
 
-Dynamic filtering ([quick guide](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-quick-guide)) will become available to advanced users.
+Dynamic filtering ([quick guide](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering:-quick-guide)) will become available to advanced users.
 
 Novice users could easily mess up uBlock's filtering through dynamic filtering, thus it is not available by default.
 
@@ -37,4 +37,4 @@ On the other hand, if you are familiar with [RequestPolicy](https://www.requestp
 
 ### Ability to filter behind-the-scene network requests
 
-See ["Behind-the-scene network requests"](https://github.com/gorhill/uBlock/wiki/Behind-the-scene-network-requests).
+See ["Behind-the-scene network requests"](https://github.com/chrisaljoudi/uBlock/wiki/Behind-the-scene-network-requests).

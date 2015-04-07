@@ -1,6 +1,6 @@
 ### Import external filter lists
 
-![Custom filter lists](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/3rd-party-filters-custom.png)
+![Custom filter lists](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/3rd-party-filters-custom.png)
 
 ### External filter lists of interest
 

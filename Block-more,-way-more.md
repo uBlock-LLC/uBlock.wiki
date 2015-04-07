@@ -2,11 +2,11 @@
 
 But there is an interesting hosts file available which is not enabled by default out-of-the-box: [hpHosts ad/tracking servers](http://hosts-file.net/) list. This list contains over 20,000 hostnames linked to ad servers, trackers, and other such nuisances.
 
-![hpHosts](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/wiki-hphosts.png)
+![hpHosts](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/wiki-hphosts.png)
 
 I have been using this list for days now, and I really do not see many issues, i.e. numerous unexpected web site "breakage".
 
-I cannot select this list by default for new installs, since I have no idea yet of its likelihood of "breaking" web pages. But you may want to give it a try, adding an extra 20,000 ad servers to the filtering engine surely is of help. See results of [this benchmark](/gorhill/uBlock/wiki/Reference-benchmark) below to compare using **hpHosts ad/tracking servers** vs out-of-the-box default lists (remember, figures are what was **not** blocked, thus the lower the numbers the better).
+I cannot select this list by default for new installs, since I have no idea yet of its likelihood of "breaking" web pages. But you may want to give it a try, adding an extra 20,000 ad servers to the filtering engine surely is of help. See results of [this benchmark](/chrisaljoudi/uBlock/wiki/Reference-benchmark) below to compare using **hpHosts ad/tracking servers** vs out-of-the-box default lists (remember, figures are what was **not** blocked, thus the lower the numbers the better).
 
 **With** hpHosts ad/tracking servers:
 
@@ -36,4 +36,4 @@ Eventually, if more users try the **hpHosts ad/tracking servers** list, and repo
 
 For instance, the recent [hacking of Reuters through the Taboola content delivery network](https://medium.com/@FredericJacobs/the-reuters-compromise-by-the-syrian-electronic-army-6bf570e1a85b) would have left you unaffected if you were using this list, as **hpHosts ad/tracking servers** does contain the hostname `cdn.taboola.com`, which is from where the compromised javascript file was downloaded.
 
-So if you wish to help in making it possible to enable this list out of the box, try it, and report any breakage (after verifying the same breakage doesn't occur when the list is disabled) in [issue #17](https://github.com/gorhill/uBlock/issues/17).
+So if you wish to help in making it possible to enable this list out of the box, try it, and report any breakage (after verifying the same breakage doesn't occur when the list is disabled) in [issue #17](https://github.com/chrisaljoudi/uBlock/issues/17).

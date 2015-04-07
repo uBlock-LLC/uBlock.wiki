@@ -1,4 +1,4 @@
-Videos available for download here: <https://github.com/gorhill/uBlock/tree/master/doc/media>.
+Videos available for download here: <https://github.com/chrisaljoudi/uBlock/tree/master/doc/media>.
 
 #### Sports Illustrated (www.si.com): uBlock vs. no blocker
 

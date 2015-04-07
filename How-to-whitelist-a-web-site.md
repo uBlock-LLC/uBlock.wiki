@@ -2,7 +2,7 @@ I've seen a couple of feedbacks in the store of people who wish it was possible 
 
 The feature is already available, it is the big power button: it serves to whitelist the current web site, its state will be remembered next time you visit the web site.
 
-![uBlock's popup](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/popup-1.png)
+![uBlock's popup](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/popup-1.png)
 
 ### Detailed syntax
 

@@ -2,7 +2,7 @@ Just a page to collect my counterarguments when I spot something which I believe
 
 #### Who cares about efficiency, I have 8 GB
 
-I heard this argument so often from apologists of bloated software that I decided to give the counterargument its [own page](https://github.com/gorhill/uBlock/wiki/Who-cares-about-efficiency,-I-have-8-GB-and%7Cor-a-quad-core-CPU).
+I heard this argument so often from apologists of bloated software that I decided to give the counterargument its [own page](https://github.com/chrisaljoudi/uBlock/wiki/Who-cares-about-efficiency,-I-have-8-GB-and%7Cor-a-quad-core-CPU).
 
 #### Just use a hosts file
 
@@ -14,7 +14,7 @@ However, for lists of domain linked to ad servers, trackers, analytics, etc., th
 
 With hosts file under control of uBlock, it is possible to un-break web sites: a user can just disable uBlock for the web site which breaks, or an exception filter can be created to counter the blocking of a specific hostname appearing in a hosts file.
 
-Many of the exception filters in [_"uBlock filters"_](https://github.com/gorhill/uBlock/blob/master/assets/ublock/filters.txt) are actually exception filters to counter entries in the hosts files shipped with uBlock.
+Many of the exception filters in [_"uBlock filters"_](https://github.com/chrisaljoudi/uBlock/blob/master/assets/ublock/filters.txt) are actually exception filters to counter entries in the hosts files shipped with uBlock.
 
 I want the project to be committed to fully support the hosts files which ship with uBlock, i.e. report any issues arising from using these, and appropriate exception filters will be created.
 
@@ -22,7 +22,7 @@ I personally use all of these hosts files, and so far not much breakage.
 
 #### uBlock is a fork of Adblock Plus code
 
-No. Code is wholly original, it was written from scratch. There are a very few places I borrowed code from elsewhere, and this is clearly identified. For example, for the element picker, I [embedded](https://github.com/gorhill/uBlock/blob/master/js/element-picker.js#L27) [CSS.escape](http://mths.be/cssescape) from Mathias Bynens (because Chromium doesn't support yet [CSS.escape](https://developer.mozilla.org/en-US/docs/Web/API/CSS.escape)).
+No. Code is wholly original, it was written from scratch. There are a very few places I borrowed code from elsewhere, and this is clearly identified. For example, for the element picker, I [embedded](https://github.com/chrisaljoudi/uBlock/blob/master/js/element-picker.js#L27) [CSS.escape](http://mths.be/cssescape) from Mathias Bynens (because Chromium doesn't support yet [CSS.escape](https://developer.mozilla.org/en-US/docs/Web/API/CSS.escape)).
 
 #### Adblock Edge is as light as uBlock
 

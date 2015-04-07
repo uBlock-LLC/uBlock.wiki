@@ -7,7 +7,7 @@ If you really care very much about your privacy (not being tracked, data mined, 
 Unlike HTTP Switchboard, uBlock can't foil cookie headers. For privacy-minded users it is strongly suggested to...
 
 - Enable _"Block third-party cookies and site data"_ in _"Content settings"_ / _"Cookies"_.
-    - It works very well: see "Outbound cookies" in [this benchmark results](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares).
+    - It works very well: see "Outbound cookies" in [this benchmark results](https://github.com/chrisaljoudi/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares).
     - But this may break some sites. For instance, you won't be able to enter comments on Youtube.
     - Useful to know: the block also applies to local storages, not just cookies.
 - Enable _"Click to play"_ in _"Content settings"_ / _"Plug-ins"_.
@@ -39,7 +39,7 @@ If you are using uBlock, it protects you *more* against Google Analytics out of 
 
 ##### Overriding exception filters
 
-However, in [uBlock 0.5.5.0](https://github.com/gorhill/uBlock/releases/tag/0.5.5.0) a new filter option `important` was introduced with the consequence that corresponding exception rules are ignored. Example: Adding
+However, in [uBlock 0.5.5.0](https://github.com/chrisaljoudi/uBlock/releases/tag/0.5.5.0) a new filter option `important` was introduced with the consequence that corresponding exception rules are ignored. Example: Adding
 
     ||google-analytics.com^$important
 

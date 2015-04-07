@@ -5,7 +5,7 @@
 
 See code:
 
-- [chrome.webRequest](https://github.com/gorhill/uBlock/search?q=%22chrome.webRequest%22&type=Code)
+- [chrome.webRequest](https://github.com/chrisaljoudi/uBlock/search?q=%22chrome.webRequest%22&type=Code)
 
 ### "Access your tabs and browsing activity"
 
@@ -21,5 +21,5 @@ This is necessary to be able to:
 
 See code:
 
-- [chrome.tabs](https://github.com/gorhill/uBlock/search?q=%22chrome.tabs%22&type=Code)
-- [chrome.webNavigation](https://github.com/gorhill/uBlock/search?q=%22chrome.webNavigation%22&type=Code)
+- [chrome.tabs](https://github.com/chrisaljoudi/uBlock/search?q=%22chrome.tabs%22&type=Code)
+- [chrome.webNavigation](https://github.com/chrisaljoudi/uBlock/search?q=%22chrome.webNavigation%22&type=Code)

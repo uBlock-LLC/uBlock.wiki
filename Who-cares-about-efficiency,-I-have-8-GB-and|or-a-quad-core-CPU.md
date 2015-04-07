@@ -2,7 +2,7 @@ Doing more with less is a virtue in software. For users of uBlock, this means:
 
 - Less CPU churn when loading a web page, which may translate into noticeable faster page load.
 - Higher memory consumption correlates with higher CPU-cycle consumption: whatever extra memory is used is memory which has to be allocated/written to/read from (at least once)/garbage collected.
-- Free to use [more filter lists](https://github.com/gorhill/uBlock/wiki/Filter-lists:-gorhill):
+- Free to use [more filter lists](https://github.com/chrisaljoudi/uBlock/wiki/Filter-lists:-gorhill):
     - For instance, [ABP warns against using too many filter lists](https://adblockplus.org/en/getting_started#subscription): _"It is important to note that you should not add too many filterlists to Adblock Plus"_
 - Longer battery life: each time unit, however small, in which the CPU is idle rather than churning translates into extended battery life.
 - Free to use a blocker on less powerful devices
@@ -25,7 +25,7 @@ Not convinced yet? Try [this online tool](http://www.numion.com/StopWatch/index.
 If you have a multi-core CPU, and hence plenty of spare CPU cycles, granted, there may not be such a noticeable difference in page load, but other popular blockers will definitely make use of plenty of whatever spare CPU cycles available (see below) to perform the same job as uBlock.
 
 CPU overhead<br>
-![CPU overhead](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/cpu-usage-overall-chart-20141226.png)
+![CPU overhead](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/benchmarks/cpu-usage-overall-chart-20141226.png)
 
 Memory footprint<br>
-![Memory overhead](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/benchmarks/mem-usage-overall-chart-20141224.png)
+![Memory overhead](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/benchmarks/mem-usage-overall-chart-20141224.png)

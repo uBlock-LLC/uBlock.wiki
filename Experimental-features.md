@@ -6,7 +6,7 @@ If something doesn't work as expected, I suggest you first disable _"Experimenta
 
 ### Privacy exposure reduction: local mirroring
 
-[**Important note:** local mirroring is currently known to break web fonts of these end up being locally cached: [issue #291](https://github.com/gorhill/uBlock/issues/291).]
+[**Important note:** local mirroring is currently known to break web fonts of these end up being locally cached: [issue #291](https://github.com/chrisaljoudi/uBlock/issues/291).]
 
 One way users increase their privacy exposure is through [content delivery networks](http://en.wikipedia.org/wiki/Content_delivery_network) ("CDN") and likes. Good examples of CDN are `ajax.googleapis.com`, `cdnjs.cloudflare.com`, `googletagservices.com`, etc. These servers are used to serve resources to countless web sites.
 
@@ -14,11 +14,11 @@ When a resources is pulled from one of these CDNs, typically the [referrer heade
 
 In the spirit of reducing privacy exposure, local mirroring is introduced as an experimental feature in uBlock. Local mirroring allows uBlock to cache locally resources pulled from known ubiquitous CDN, and future requests for the same resource will be served locally rather than pulling it from the CDN: not pulling a resource from a CDN prevents that CDN from collecting data about your browsing habit.
 
-![zdnet.com](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/local-mirroring-example-1.png)
+![zdnet.com](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/local-mirroring-example-1.png)
 
 The picture above shows that connections to `ajax.googleapis.com`, `www.googletagservices.com`, `twitter.com` were prevented -- hence no trace left in their server logs), and local copies of the requested resources were served instead -- hence no page breakage. (Surprisingly, the above shows that requests to `googletagservices.com` are [**not blocked**](https://hg.adblockplus.org/easylist/rev/9f6e928c258a) when using _EasyList_ + _EasyPrivacy_. (_"Dan Pollock's"_, _MVPS_ and _hpHosts_ block it though.)
 
-A quick benchmark -- using [reference benchmark](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares), with the feature disabled vs. enabled shows the following:
+A quick benchmark -- using [reference benchmark](https://github.com/chrisaljoudi/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares), with the feature disabled vs. enabled shows the following:
 
 **Disabled:** <br>
 URLs visited: 60 <br>
@@ -36,7 +36,7 @@ Net requests: 3,174 / 6,156 <br>
 
 As seen above, a significant amount of connections to third-party ubiquitous CDNs were foiled with local mirroring enabled. This contribute to reducing privacy exposure, without breaking web pages.
 
-![Local mirroring results](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/local-mirroring.png)
+![Local mirroring results](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/local-mirroring.png)
 
 Advantages of local mirroring:
 - Reduction of privacy exposure
@@ -48,7 +48,7 @@ Disadvantage of local mirroring:
 
 ##### Update
 
-[Following cut & pasted [from here](https://github.com/gorhill/uBlock/issues/264#issuecomment-57812998)]
+[Following cut & pasted [from here](https://github.com/chrisaljoudi/uBlock/issues/264#issuecomment-57812998)]
 
 I ran a new benchmark with uBlock 0.6.6.0-rc.0 and ABP 1.8.5 with the same lists (except Peter Lowe's because there is no easy convenient way to install it in Adblock Plus -- so I assume users are likely to not bother).
 

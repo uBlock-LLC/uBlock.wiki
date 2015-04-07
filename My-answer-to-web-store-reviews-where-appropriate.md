@@ -50,7 +50,7 @@ No thanks for quickly jumping to baseless conclusions.
 
 That site is completely broken, and µBlock has nothing to do with this:
 
-![figure 1](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/chrome-store-david-h-mason.png)
+![figure 1](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/chrome-store-david-h-mason.png)
 
 That's the same URL, but using Adblock Plus. I get the same result without any blocker. Same result on Firefox. Etc.
 
@@ -133,7 +133,7 @@ Then just un-select all lists except _EasyList_ from the _"3rd-party filters"_ i
 
 I did try specifically [instapaper.com](https://instapaper.com), and it appears it was working just fine. Whatever _specific_ is not working should be brought as an issue.
 
-I personally use [more than the default filter lists](https://github.com/gorhill/uBlock/wiki/Filter-lists:-gorhill), and I barely have to whitelist any site, so I am rather skeptical at the claims of _"constantly having to whitelist"_.
+I personally use [more than the default filter lists](https://github.com/chrisaljoudi/uBlock/wiki/Filter-lists:-gorhill), and I barely have to whitelist any site, so I am rather skeptical at the claims of _"constantly having to whitelist"_.
 
 ***
 
@@ -165,7 +165,7 @@ The reason the memory and CPU is low (thanks for noticing) is the code was writt
 
 > Going to have to agree with another reviewer - this blocker is great on memory usage, but blocks many other fields (i.e. my insurance company's login fields, the Target.com search box).  [...] [4-star rating]
 
-Just to highlight how important it is to be specific when something doesn't work... Here I am given something **specific**: _"blocks [...] the Target.com search box"_. So **now** I can investigate. Well, the problem exists also with Adblock Plus, as the issue is caused by a filter in _EasyPrivacy_. Thus to workaround that filter which break target.com, [I created an exception filter](https://github.com/gorhill/uBlock/commit/6cc70d5c284f14e0c5fb2aa6c0fe184d6347b843) to cancel the one causing problem in _EasyPrivacy_.
+Just to highlight how important it is to be specific when something doesn't work... Here I am given something **specific**: _"blocks [...] the Target.com search box"_. So **now** I can investigate. Well, the problem exists also with Adblock Plus, as the issue is caused by a filter in _EasyPrivacy_. Thus to workaround that filter which break target.com, [I created an exception filter](https://github.com/chrisaljoudi/uBlock/commit/6cc70d5c284f14e0c5fb2aa6c0fe184d6347b843) to cancel the one causing problem in _EasyPrivacy_.
 
 µBlock has no control over _EasyList_, _EasyPrivacy_, these are hosted on Adblock Plus server.
 
@@ -189,7 +189,7 @@ Google translate:
 > When you run the code page appears insert on what that's hxxp://www.faceporn.net/free `<style id="ublock-preload-1ae7a5f130fc79b4fdb8a4272d9426b5">[href^="http://www.faceporn.net/free?"]
 {display:none! important;}</style>`
 
-See [issue #161](https://github.com/gorhill/uBlock/issues/161). The following filter is in [_EasyList_](https://easylist-downloads.adblockplus.org/):
+See [issue #161](https://github.com/chrisaljoudi/uBlock/issues/161). The following filter is in [_EasyList_](https://easylist-downloads.adblockplus.org/):
 
     ##a[href^="http://www.faceporn.net/free?"]
 
