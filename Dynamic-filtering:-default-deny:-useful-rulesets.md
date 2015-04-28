@@ -14,6 +14,14 @@ Reminder: the `noop` rule action means that network requests will not be filtere
     # Exception for enabling firefox sync
     * services.mozilla.com * noop
 
+    # Embedded Youtube videos
+    # If you block youtube.com by default, NO connections to the following
+    # hostnames will occur when a Youtube video is embedded in web page.
+    # As soon as you allow youtube.com on the page, the page will connect
+    # to these hostnames and the embedded video will work right away.
+    * ytimg.com * noop
+    * googlevideo.com * noop
+
     # Local
 
     # 9to5mac.com
@@ -41,6 +49,11 @@ Reminder: the `noop` rule action means that network requests will not be filtere
     www.bloomberg.com bwbx.io * noop
     www.bloomberg.com gotraffic.net * noop
 
+    # bloombergview.com
+    www.bloombergview.com bloomberg.com * noop
+    www.bloombergview.com btrd.net * noop
+    www.bloombergview.com gotraffic.net * noop
+
     # buzzfeed.com
     www.buzzfeed.com akamaihd.net * noop
     www.buzzfeed.com buzzfed.com * noop
@@ -67,6 +80,9 @@ Reminder: the `noop` rule action means that network requests will not be filtere
     # deviantart.com
     deviantart.com deviantart.net * noop
 
+    # discovery.com
+    news.discovery.com ddmcdn.com * noop
+
     # dslreports.com
     www.dslreports.com dslr.net * noop
 
@@ -90,6 +106,7 @@ Reminder: the `noop` rule action means that network requests will not be filtere
 
     # fastcompany.com
     www.fastcompany.com fastcompany.net * noop
+    www.fastcodesign.com fastcompany.net * noop
 
     # fool.com
     www.fool.com foolcdn.com * noop
@@ -189,6 +206,9 @@ Reminder: the `noop` rule action means that network requests will not be filtere
     mozilla.org mozilla.net * noop
     mozilla.org mozillademos.org * noop
 
+    # mywot.com
+    www.mywot.com mywot.net * noop
+
     # nbcnews.com
     www.nbcnews.com nbcudigitaladops.com * noop
     www.nbcnews.com s-nbcnews.com * noop
@@ -198,6 +218,9 @@ Reminder: the `noop` rule action means that network requests will not be filtere
 
     # pinterest.com
     www.pinterest.com pinimg.com * noop
+
+    # rawstory.com
+    www.rawstory.com netdna-cdn.com * noop
 
     # reddit.com
     reddit.com redditmedia.com * noop
@@ -248,6 +271,10 @@ Reminder: the `noop` rule action means that network requests will not be filtere
     # techrepublic.com
     www.techrepublic.com cbsimg.net * noop
     www.techrepublic.com cbsistatic.com * noop
+
+    # ted.com
+    www.ted.com akamaihd.net * noop
+    www.ted.com tedcdn.com * noop
 
     # theguardian.com
     www.theguardian.com guardianapps.co.uk * noop
