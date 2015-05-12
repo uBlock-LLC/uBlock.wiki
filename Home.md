@@ -33,4 +33,3 @@
 - [About "This other extension reports more stuff blocked!"](https://github.com/chrisaljoudi/uBlock/wiki/About-%22This-other-extension-reports-more-stuff-blocked!%22)
 - [Various videos showing side by side comparison of the load speed of complex sites](https://github.com/chrisaljoudi/uBlock/wiki/Various-videos-showing-side-by-side-comparison-of-the-load-speed-of-complex-sites)
 - [What uBlock can and can not (currently) do](https://github.com/chrisaljoudi/uBlock/wiki/What-uBlock-can-and-can-not-(currently)-do)
-- [Forks and "forks" of uBlock](https://github.com/chrisaljoudi/uBlock/wiki/Forks-and-%22forks%22-of-uBlock)
