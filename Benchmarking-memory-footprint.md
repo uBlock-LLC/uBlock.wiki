@@ -17,8 +17,8 @@
 
 1. Have the benchmarked blocker enabled and properly setup
 1. Have only the "new tab" opened
-1. Quit Firefox
-1. Launch Firefox
+1. Quit browser
+1. Launch browser
 1. Paste <http://news.yahoo.com/> in address bar, wait for page to finish loading
 1. Open new tab, paste <http://news.google.com/>, wait for page to finish loading
 1. Open new tab, paste <http://www.huffingtonpost.com/>, wait for page to finish loading
@@ -49,7 +49,7 @@ So I did the **exact** above steps for no blocker, ABP, uBlock.
     - **Adblock Plus** 1.8.8: **1,509.05 MB** (reference _plus_ 339.7 MB)
     - **µBlock** 0.8.2.0: **1,042.94 MB** (reference _minus_ 126.41 MB, ABP _minus_ 466.11 MB)
 
-**Important:** You can't compare directly the figures between the browsers -- they are taken using different methodology from one browser to the other. The benchmarks are more to compare the figures for various blockers within the same browser.
+**Important:** You can't compare directly the figures between the browsers -- internally, the browsers measure the numbers differently from each others. The benchmarks are meant to compare the figures for various blockers within the same browser.
 
 #### Notes
 
