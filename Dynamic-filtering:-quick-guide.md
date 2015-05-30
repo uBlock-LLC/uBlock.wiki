@@ -51,6 +51,8 @@ Sensible security- and privacy-wise: blocking all 3rd-party frames by default ev
 
 **_Dynamic filtering_ overrides _static filtering_**. This means a _block_ dynamic rule will override any existing _allow_ static filters. This means you can block with 100% certainty using dynamic filtering rules. Similarly, an _allow_ dynamic filtering rule will override any existing _block_ static filters, i.e. you can allow with 100% certainty with dynamic filtering (useful to un-break sites broken by some static filters).
 
+Update: With the addition of strict filtering, the above is no longer accurate.  Dynamic filters will not override a strictly filtered host or domain.
+
 ***
 
 All embedded 3rd-party frames were blocked on the page. Good. However it appears there was an embedded Youtube video in the article:
