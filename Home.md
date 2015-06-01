@@ -18,7 +18,6 @@
 - [Privacy stuff](https://github.com/chrisaljoudi/uBlock/wiki/Privacy-stuff)
 - [Filter syntax extensions](https://github.com/chrisaljoudi/uBlock/wiki/Filter-syntax-extensions)
 - [Dynamic filtering](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering)
-- [Experimental features](https://github.com/chrisaljoudi/uBlock/wiki/Experimental-features)
 - [Tricks and tips](https://github.com/chrisaljoudi/uBlock/wiki/Tricks-and-tips)
 - [uBlock vs. ABP: efficiency compared](https://github.com/chrisaljoudi/uBlock/wiki/uBlock-vs.-ABP:-efficiency-compared)
     - [Own memory usage: benchmarks over time](https://github.com/chrisaljoudi/uBlock/wiki/Own-memory-usage:-benchmarks-over-time)
