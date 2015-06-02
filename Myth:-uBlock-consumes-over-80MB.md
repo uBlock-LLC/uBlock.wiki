@@ -9,7 +9,7 @@ So if you look at the task manager **right after** uBlock has loaded and parsed 
 
 If the browser is idle enough, before one minute has elapsed, the browser should be able to [garbage collect](http://en.wikipedia.org/wiki/Garbage_collection_(computer_science)) the temporary memory which was freed by uBlock after it finished loading and parsing the filter lists:
 
-![uBlock's memory footprint](https://raw.githubusercontent.com/gorhill/uBlock/master/doc/img/mem-footprint-at-launch-time.png)
+![uBlock's memory footprint](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/mem-footprint-at-launch-time.png)
 
 The top image shows the memory footprint of uBlock right after launch (Chrome 64-bit) (expect similar memory footprint each time the filter lists have to be reloaded). The image at the bottom shows the memory footprint of uBlock before one minute has elapsed while the browser is idle.
 
