@@ -10,4 +10,8 @@ In any case, the ability to "disable" uBlock everywhere is now available, as a s
 
 ![Allow everything everwhere](https://cloud.githubusercontent.com/assets/585534/6097114/04368716-af7e-11e4-8ca8-49ffdaa49fa6.png)
 
-Though it's more _"allow everything from everywhere"_, it's as good as _"globally turn off uBlock"_.
+Though it's more "allow everything from everywhere", it's as good as "globally turn off uBlock". You can revert it by clicking on the eraser button.
+
+Addendum: The above is no longer correct. According to gorhill: "This is a suggested workaround which may and may not work depending on whether there are current dynamic rules in use, and since now there is strict blocking (wiki was written before strict blocking), strict blocking has precedence over dynamic filtering for doc request." ( source: https://github.com/gorhill/uBlock/issues/255#issuecomment-106779773 )
+
+In other words, all sites that are filtered to block the entire domain will still not work even with this workaround when strict blocking (recommended) is enabled.
