@@ -1,7 +1,4 @@
-<sup>[中文](https://github.com/fang5566/uBlock/wiki/Home)</sup>
-
-***
-
+- Chinese translation of this Wiki: <sup>[中文](https://github.com/fang5566/uBlock/wiki/Home)</sup>
 - [Change log](https://github.com/chrisaljoudi/uBlock/releases) ([old one](https://github.com/chrisaljoudi/uBlock/wiki/Change-log))
 - Quick guides:
     - [The popup user interface](https://github.com/chrisaljoudi/uBlock/wiki/Quick-guide:-popup-user-interface)
