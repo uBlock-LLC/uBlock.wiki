@@ -6,7 +6,7 @@
     - [Dynamic filtering](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering:-quick-guide)
 - [FAQ](https://github.com/chrisaljoudi/uBlock/wiki/FAQ)
 - [Does uBlock block ads or just hide them?](https://github.com/chrisaljoudi/uBlock/wiki/Does-uBlock-block-ads-or-just-hide-them%3F)
-- [About the required permissions](https://github.com/chrisaljoudi/uBlock/wiki/About-the-required-permissions)
+- [About the required permissions in Chromium](https://github.com/chrisaljoudi/uBlock/wiki/About-the-required-permissions)
 - [Memory footprint: what happens inside uBlock after installation](https://github.com/chrisaljoudi/uBlock/wiki/Memory-footprint:-what-happens-inside-uBlock-after-installation)
 - [About that CSS selector with "www.faceporn.net" in it...](https://github.com/chrisaljoudi/uBlock/wiki/About-that-CSS-selector-with-%22www.faceporn.net%22-in-it...)
 - [How to whitelist a web site](https://github.com/chrisaljoudi/uBlock/wiki/How-to-whitelist-a-web-site)
