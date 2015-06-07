@@ -9,12 +9,11 @@ A dynamic filtering rule consists of four components:
 - Source hostname
 - Destination hostname
 - Request type
-- Keyword
-- Keys
+- Action
 
-    source-hostname destination-hostname request-type action
+`source-hostname destination-hostname request-type action`
 
-The source hostname always corresponds to the hostname extracted from the URL of the web page in the browser.  The destination hostname correspond to the hostname extracted from the URL of a remote resource which the web page is fetching (or trying to).  The request type is the type of the fetched resource.  A request can be blocked, allowed, or ignored.(specifies what to do with a request that matches the other three components)
+The `source hostname` always corresponds to the hostname extracted from the URL of the web page in the browser.  The `destination hostname` corresponds to the hostname extracted from the URL of a remote resource which the web page is fetching (or trying to).  The `request type` is the type of the fetched resource; a request can be blocked, allowed, or ignored.  The `action` specifies what to do with a request that matches the other three components.
 
 
 ### Type-based rules
