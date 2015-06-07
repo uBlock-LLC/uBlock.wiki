@@ -4,19 +4,19 @@
 
 ### Rule syntax
 
-A dynamic filtering rule is made of four components:
-1. Source hostname
-2. Destination hostname
-3. Request type
-4. Keyword (specifies what to do with a request that matches the other three components)
+A dynamic filtering rule consists of four components:  
+     1. Source hostname  
+     2. Destination hostname  
+     3. Request type  
+     4. Keyword (specifies what to do with a request that matches the other three components)  
 
     source-hostname destination-hostname request-type action
 
-Source hostname always correspond to the hostname extracted from the URL of the web page in the browser. The destination hostname correspond to the hostname extracted from the URL of a remote resource which the web page is fetching (or trying to). The type is the type of the fetched resource. A request can be blocked, allowed, or ignored.
+The source hostname always corresponds to the hostname extracted from the URL of the web page in the browser.  The destination hostname correspond to the hostname extracted from the URL of a remote resource which the web page is fetching (or trying to).  The request type is the type of the fetched resource.  A request can be blocked, allowed, or ignored.
 
 ### Type-based rules
 
-Type-based rules are used to filter specific types of request on a web page. There currently exists seven types of request which can be dynamically filtered:
+Type-based rules are used to filter specific types of request on a web page. There currently are seven types of request which can be dynamically filtered:
 
 - `*`: any type of request
 - `image`: images
