@@ -15,4 +15,4 @@ Though it's more "allow everything from everywhere", it's as good as "globally t
 _**Important Addendum:**_ The above is no longer correct. According to gorhill: "This is a suggested workaround which may and may not work depending on whether there are current dynamic rules in use, and since now there is strict blocking (wiki was written before strict blocking), strict blocking has precedence over dynamic filtering for doc request."
 <br>source: https://github.com/gorhill/uBlock/issues/255#issuecomment-106779773
 
-In other words, all sites that are filtered to block the entire domain will still not work even with this workaround when strict blocking (recommended) is enabled.
+In other words, all sites that are filtered to block the entire domain will still not work even with this workaround when strict blocking is enabled (which is recommended).
