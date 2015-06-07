@@ -1,15 +1,9 @@
-<sup>[中文](https://github.com/fang5566/uBlock/wiki/%C2%B5Block-%E5%92%8C-ABP-%E5%9C%A8%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87%E6%96%B9%E9%9D%A2%E7%9A%84%E5%AF%B9%E6%AF%94)</sup>
-
-***
-
-Here is a quick illustrated comparison of efficiency using various angles. Each extension were tested alone, as the only extension present. Benchmarking was performed with Chromium on Linux Mint 64-bit.
+Here is a quick illustrated comparison of efficiency using various angles.  Each extension was tested alone, as the only extension present.  Benchmarking was performed with Chromium on Linux Mint 64-bit.
 
 - [Own memory footprint](#own-memory-footprint)
 - [Added CPU overhead to each net request](#added-cpu-overhead-to-each-net-request)
 - [Added memory footprint to web pages](#added-memory-footprint-to-web-pages)
 - [Added CPU overhead to web pages](#added-cpu-overhead-to-web-pages)
-
-By the way, I need to dispel a silly myth given how often it surfaces: [Adblock Edge uses Adblock Plus filtering engine](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/abp-abe.png), so it is **not** more efficient than ABP.
 
 ### Own memory footprint
 
