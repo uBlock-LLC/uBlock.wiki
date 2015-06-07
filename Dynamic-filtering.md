@@ -2,7 +2,7 @@
 
 ***
 
-Dynamic filtering is available to [advanced users](https://github.com/chrisaljoudi/uBlock/wiki/Advanced-user-features). Dynamic filtering in current uBlock versions can act as a complete replacement of [RequestPolicy](https://addons.mozilla.org/firefox/addon/requestpolicy/), or similar add-ons.
+Dynamic filtering is available in [Advanced Mode](https://github.com/chrisaljoudi/uBlock/wiki/Advanced-Mode). Dynamic filtering in current uBlock versions can act as a complete replacement of [RequestPolicy](https://addons.mozilla.org/firefox/addon/requestpolicy/), or similar add-ons.
 
 - [Quick guide](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering:-quick-guide)
 - [Rule precedence](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering:-precedence)
