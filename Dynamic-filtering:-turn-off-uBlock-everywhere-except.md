@@ -1,8 +1,7 @@
 [Back to "Dynamic-filtering"](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering)
 
 ***
-
-How to achieve "blacklist mode", these are the steps:
+To achieve "blacklist mode", follow these steps:
 
 - global allow `all` cell
     - "global" = 1st column
