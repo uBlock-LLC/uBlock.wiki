@@ -1,7 +1,7 @@
 ### "Access your data on all web sites"
 
-- To be able to inspect all net requests so that they can be cancelled if needed.
-    - Only on http- and https-based URL addresses.
+- To inspect all net requests so that they can be canceled if needed.
+    - Only on http and https URL addresses.
 
 See code:
 
@@ -9,7 +9,7 @@ See code:
 
 ### "Access your tabs and browsing activity"
 
-This is necessary to be able to:
+This is necessary to:
 
 - Create new tabs (when you click on a filter list, to see its content)
 - To detect when a tab is added or removed:
