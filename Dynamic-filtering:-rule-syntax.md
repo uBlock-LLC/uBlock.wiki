@@ -6,10 +6,11 @@
 
 A dynamic filtering rule consists of four components:  
 
-- Source hostname  
+- Source hostname
 - Destination hostname
 - Request type
 - Keyword
+- Keys
 
     source-hostname destination-hostname request-type action
 
