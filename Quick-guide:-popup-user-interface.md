@@ -10,7 +10,7 @@
 
 ***
 
-This is uBlock's popup UI when you click on uBlock's icon in the toolbar:
+This is uBlock's popup UI when you click on the uBlock icon in the toolbar:
 
 ![Popup UI](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/popup-1.png)
 
