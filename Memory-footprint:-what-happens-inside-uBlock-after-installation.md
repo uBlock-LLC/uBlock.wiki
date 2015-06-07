@@ -32,7 +32,7 @@ Also, if you want to look at memory figures, in addition to the above notes rega
 - The [Chromium bug](https://code.google.com/p/chromium/issues/detail?id=441500) which causes systematically a memory leak when opening an extension popup UI.
 - Currently opened extension option page(s) contribute to increase the extension's memory use
 - Sometimes a browser's garbage collector ("GC") is lazier than others, i.e. it may takes longer to kick in.
-    - In my benchmarks, it has happened I had to force a GC cycle using dev tools.
+    - In benchmarks, sometimes I had to force a GC cycle using dev tools.
 
 ***
 
