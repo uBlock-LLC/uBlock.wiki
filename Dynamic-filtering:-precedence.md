@@ -2,7 +2,7 @@
 
 ***
 
-First: Whitelist directives override both dynamic filtering _and_ static filtering. Whitelist directives appear in the [_Whitelist_ pane in the dashboard](https://github.com/chrisaljoudi/uBlock/wiki/How-to-whitelist-a-web-site), and they are used to completely disable filtering. The [big blue button in the popup UI](https://github.com/chrisaljoudi/uBlock/wiki/Quick-guide:-popup-user-interface#the-large-power-button) is used to easily whitelist the current site/page.
+First: Whitelist directives override both dynamic filtering _and_ static filtering. Whitelist directives appear in the [_Whitelist_ pane in the dashboard](https://github.com/chrisaljoudi/uBlock/wiki/How-to-whitelist-a-web-site), and they are used to completely disable filtering. The [big blue power button in the popup UI](https://github.com/chrisaljoudi/uBlock/wiki/Quick-guide:-popup-user-interface#the-large-power-button) is used to easily whitelist the current site/page.
 
 ***
 
@@ -30,4 +30,4 @@ Party-specific and type-specific cells override party-specific cells:
 
 All cells override the `all` cells. The local `all` cell overrides the global `all` cell.
 
-The UI is designed in such way that the precedence logic should quickly become obvious with usage.
+The UI is designed in such way that the precedence logic should become obvious with usage.
