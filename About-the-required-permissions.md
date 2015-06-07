@@ -1,6 +1,7 @@
 ### "Access your data on all web sites"
 
-- To inspect all net requests so that they can be canceled if needed.
+This is necessary to:
+- Inspect all net requests so that they can be canceled if needed.
     - Only on http and https URL addresses.
 
 See code:
@@ -12,12 +13,12 @@ See code:
 This is necessary to:
 
 - Create new tabs (when you click on a filter list, to see its content)
-- To detect when a tab is added or removed:
-- To update badge
-- To flush from memory internal data structures
-- To find out which tab is currently active (to fill popup menu with associated stats/settings)
-- To be able to inject the element picker script
-- To implement the popup-blocker
+- Detect when a tab is added or removed:
+- Update badge
+- Flush from memory internal data structures
+- Find out which tab is currently active (to fill popup menu with associated stats/settings)
+- Inject the element picker script
+- Implement the popup-blocker
 
 See code:
 
