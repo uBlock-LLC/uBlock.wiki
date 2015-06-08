@@ -2,7 +2,7 @@ TL;DR: Do **not** rely on a number shown on an extension badge to judge the amou
 
 ***
 
-For both Adblock Plus and uBlock (and many other filtering extensions), the badge on the icon reports the number of net requests blocked by the extension.
+For both Adblock Plus (ABP) and uBlock (and many other filtering extensions), the badge on the icon reports the number of net requests blocked by the extension.
 
 Sometimes, for the same page, one extension can report more stuff blocked than the other, while the reality could be the opposite.
 
