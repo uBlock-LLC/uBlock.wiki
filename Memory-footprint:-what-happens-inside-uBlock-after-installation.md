@@ -13,10 +13,10 @@
     - Again, this short-term memory churning causes uBlock's baseline memory footprint to grow further
     - Any change in the selection of filter lists, or change in the content of selected filter lists will invalidate uBlock's selfie
 1. Even after the growth in memory baseline, uBlock's _own memory_ footprint is still quite a bit smaller than that of Adblock Plus (ABP) -- once the garbage collector does its job
-1. uBlock's much smaller _contributed memory_ footprint to web pages is much smaller than that of ABP
+1. uBlock's _contributed memory_ footprint to web pages is much smaller than that of ABP
     - The contributed footprint to web pages is part of the memory footprint of the web pages themselves 
     - As opposed to an extension's own memory footprint, visible using Chromium's _"Task Manager"_, the contributed memory footprint to web pages cannot be easily seen by users
-    - Though this measure is not readily visible, it's where you get the biggest bang for the buck with uBlock relative to ABP -- because uBlock **does not** inject thousands of CSS rules into pages and embedded frames (unlike ABP)
+    - Though this measure is not readily visible, it is where you get the biggest bang for the buck with uBlock compared to ABP -- because uBlock **does not** inject thousands of CSS rules into pages and embedded frames (unlike ABP)
 
 Once you have reached the point where there is a valid uBlock selfie, µBlock will run the most efficiently.
 
@@ -29,7 +29,7 @@ In summary, uBlock will perform at best efficiency if you give it time to optimi
 
 Also, if you want to look at memory figures, in addition to the above notes regarding garbage collection, keep in mind:
 
-- The [Chromium bug](https://code.google.com/p/chromium/issues/detail?id=441500) which causes systematically a memory leak when opening an extension popup UI.
+- The [Chromium bug](https://code.google.com/p/chromium/issues/detail?id=441500) which causes a memory leak when opening any extension's popup UI.
 - Currently opened extension option page(s) contribute to increase the extension's memory use
 - Sometimes a browser's garbage collector ("GC") is lazier than others, i.e. it may takes longer to kick in.
     - In benchmarks, sometimes a GC cycle had to be forced using dev tools.
