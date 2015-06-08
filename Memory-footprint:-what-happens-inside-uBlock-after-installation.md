@@ -36,6 +36,6 @@ Also, if you want to look at memory figures, in addition to the above notes rega
 
 ***
 
-- Note: The above is especially true for Chromium-based browsers.  However, with the [early preview of the Firefox version](https://github.com/chrisaljoudi/uBlock/issues/27#issuecomment-67308172), the memory churning referred to above seems to result in much smaller memory peak usage.
+- Note: The above is especially true for Chromium-based browsers.  However, with the [early preview of the Firefox version](https://github.com/chrisaljoudi/uBlock/issues/27#issuecomment-67308172), the memory churning described above seems to result in a much smaller memory peak usage.
 - Related: ["Notes on memory benchmarks, selfies"](https://github.com/chrisaljoudi/uBlock/wiki/Notes-on-memory-benchmarks,-selfies)
-- Beware: ["Popup UI of extensions causes systematic memory leaks on Chromium-based browsers"](https://code.google.com/p/chromium/issues/detail?id=441500)
+- Beware: ["Popup UI of extensions causes systematic memory leaks in Chromium-based browsers"](https://code.google.com/p/chromium/issues/detail?id=441500)
