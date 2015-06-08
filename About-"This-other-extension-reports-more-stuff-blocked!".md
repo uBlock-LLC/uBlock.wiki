@@ -55,6 +55,7 @@ In summary, do not rely on the badge to judge how much is being blocked.
 
 On the other hand, blocking too much may "break" some aspects of a web site, so in the end, as long as you understand what is really happening under the hood, you can make informed decisions.
 
-Update: To be objective and unbiased, there are only two ways one filtering tool will block more than another.  The first is if it designed to actually block different content.  The second is if is equipped with more filters.  The above tests likely are biased in that the results are probably reflective of the tester configuring uBlock with more filtering lists than ABP.  The only validity of the above tests is to demonstrate that a higher number on an extension badge does not indicate more blocking.
+_**Update:**_
+To be objective and unbiased, there are only two ways one filtering tool will block more than another.  The first is if it designed to actually block different content.  The second is if is equipped with more filters.  The above tests likely are biased in that the results are probably reflective of the tester configuring uBlock with more filtering lists than ABP.  The only validity of the above tests is to demonstrate that a higher number on an extension badge does not indicate more blocking.
 
 That said, uBlock has two distinct blocking advantages over ABP.  The first is _Strict Blocking_.  Strict blocking allows uBlock to block a site at the highest level.  ABP does not have this ability.  The second is that uBlock is designed to be much more efficient than ABP; as a result, uBlock can handle many more filters than ABP while bogging down the system less.
