@@ -22,7 +22,7 @@ Once you have reached the point where there is a valid uBlock selfie, µBlock wi
 
 The next time you launch uBlock and there is a valid selfie, the load time will be a fraction of the load time when no selfie is available <sup>[1]</sup>, and uBlock's baseline memory footprint will be smaller than when uBlock launches without a selfie available.
 
-So my point is that uBlock will perform at best efficiency if you give it time to optimize itself after installation: In subsequent launches, uBlock will perform more efficiently than what you may have observed immediately after you installed it.
+In summary, uBlock will perform at best efficiency if you give it time to optimize itself after installation.  In subsequent launches, uBlock will perform more efficiently than what you may have observed immediately after you installed it.
 
 <sub>[1] See <https://www.youtube.com/watch?v=BpypOeK10N8></sub>
 ***
