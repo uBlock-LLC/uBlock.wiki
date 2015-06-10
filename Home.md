@@ -1,5 +1,5 @@
 - [Chinese translation of this wiki: 中文](https://github.com/fang5566/uBlock/wiki/Home)
-- [Change log](https://github.com/chrisaljoudi/uBlock/releases) ([previous one](https://github.com/chrisaljoudi/uBlock/wiki/Change-log))
+- [Change log](https://github.com/chrisaljoudi/uBlock/releases) ([previous log](https://github.com/chrisaljoudi/uBlock/wiki/Change-log))
 - Quick guides
     - [The popup user interface](https://github.com/chrisaljoudi/uBlock/wiki/Quick-guide:-popup-user-interface)
     - [The network request logger](https://github.com/chrisaljoudi/uBlock/wiki/The-network-request-logger)
