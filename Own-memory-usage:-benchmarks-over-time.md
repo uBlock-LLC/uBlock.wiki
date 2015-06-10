@@ -1,4 +1,4 @@
-Just a place for me to keep track of comparative memory usage over time. Screenshot before/after [reference benchmark](https://github.com/chrisaljoudi/uBlock/wiki/Reference-benchmark). Great care taken to ensure memory was garbage collected before screenshots taken. To force memory garbage collection, browser left on idle for more than 1 minute, then dev console of each extension opened, _Timeline_ tab, then clicked twice on the trash can icon.
+This page is a place to keep track of comparative memory usage over time.  Screenshots are before/after [reference benchmark](https://github.com/chrisaljoudi/uBlock/wiki/Reference-benchmark).  Great care employed to ensure memory was garbage collected before screenshots taken.  To force memory garbage collection, browser left idle for more than 1 minute, then the dev console of each extension opened, _Timeline_ tab, then clicked twice on the trashcan icon.
 
 ### 23 December 2014
 
@@ -15,7 +15,7 @@ After benchmark completed:<br>
 ![after](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/benchmarks/mem-usage-20141223-after.png)
 
 Observations during benchmark:
-- ABP/AdBlock/Adguard are CPU intensive. Whereas uBlock consistently show at most low-single digit CPU usage, other blockers are most often showing double-digit CPU usage, and sometimes in the high double-digit range.
+- ABP/AdBlock/Adguard are CPU intensive. Whereas uBlock consistently shows at most low-single digit CPU usage, other blockers are most often showing double-digit CPU usage, and sometimes in the high double-digit range.
 
 Settings:
 - **uBlock 0.8.2.2**: _EasyList_, _EasyPrivacy_, _Peter Lowe's_, _Fanboy’s Social Blocking List‎_, all malware lists (3). Launched with a valid selfie (i.e. less memory churning at launch).
@@ -56,4 +56,4 @@ Settings:
 
 Notes:
 
-I chose to not benchmark AdGuard, because of the privacy issues when enabling _Malware/phishing protection_.
+Did not benchmark AdGuard due to the privacy issues when enabling _Malware/phishing protection_.
