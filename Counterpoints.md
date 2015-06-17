@@ -4,7 +4,7 @@ uBlock supports the parsing and applying of [hosts files](http://en.wikipedia.or
 
 Using a hosts file at the OS-level rather than the uBlock-level is definitely the better solution for lists of malware domain, since these malware-linked domains would be blocked system-wide at the OS-level, and all applications would benefit from it (instead of just the browser in which uBlock is installed).
 
-However, for lists of domain linked to ad servers, trackers, analytics, et al, this is not a good solution: **You can't easily un-break web pages with a hosts file, which operates at the OS-level.**
+However, for lists of domain linked to ad servers, trackers, analytics, et al, this is not a good solution: **You can't easily un-break web pages with a hosts file, which operates at the OS level.**
 
 With hosts file entries under the control of uBlock, it is possible to un-break web sites: a user can just disable uBlock for the web site which breaks, or an exception filter can be created to counter the blocking of a specific hostname appearing in a hosts file.
 
