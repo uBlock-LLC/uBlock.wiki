@@ -1,4 +1,4 @@
-Rigorous benchmarks demonstrate that uBlock is significantly less resource intensive than Adblock Plus.
+Rigorous benchmarks demonstrate that uBlock is significantly less resource intensive than Adblock Plus (ABP).
 
 Sloppy benchmarks can lead to the misconception that uBlock is just a tad less resource intensive than ABP.  Examples:
 
