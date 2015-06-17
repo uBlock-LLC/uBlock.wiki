@@ -6,7 +6,7 @@ The big power button in the uBlock popup will whitelist the current website.  It
 
 All whitelist directives are matched against the URL address of web pages.
 
-As of version uBlock 0.8.2.0, the whitelist directive syntax is split into three classes:
+As of uBlock version 0.8.2.0, the whitelist directive syntax is split into three classes:
 - Plain
 - Complex
 - Comment
@@ -52,4 +52,4 @@ Wildcards can be used at any position. However, when a wildcard is used within t
 
 ### Other details
 
-If you re-enable uBlock by clicking the whitelist button in the popup while a whitelist directive you created is in effect, your whitelist directive will simply be commented out. This way, you can bring it back to life if ever you un-whitelist by mistake.
+If you re-enable uBlock by clicking the whitelist button in the popup while a whitelist directive you created is in effect, your whitelist directive will simply be commented out. This way, you can quickly bring it back if you ever un-whitelist by mistake.
