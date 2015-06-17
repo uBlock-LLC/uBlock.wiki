@@ -1,8 +1,4 @@
-Just a page to collect my counterarguments when I spot something which I believe deserve countering.
-
-#### Who cares about efficiency, I have 8 GB
-
-I heard this argument so often from apologists of bloated software that I decided to give the counterargument its [own page](https://github.com/chrisaljoudi/uBlock/wiki/Who-cares-about-efficiency,-I-have-8-GB-and%7Cor-a-quad-core-CPU).
+Just a page to collect counterpoints.
 
 #### Just use a hosts file
 
