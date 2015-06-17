@@ -1,6 +1,6 @@
 ##### Intro
 
-If you really care about privacy (not being tracked, data-mined, etc.), uBlock is a crutch (a good one, though), even with _EasyPrivacy_ enabled (this is true for any "content or ad blocker"). If you want more than a good crutch, [uMatrix](https://github.com/gorhill/uMatrix) or [HTTP Switchboard](https://github.com/gorhill/httpswitchboard#http-switchboard-for-chromium) is the way to go: either gives you full disclosure and full control of what web pages do.
+If you really care about privacy (not being tracked, data-mined, etc.), uBlock is a crutch (a good one, though), even with the _EasyPrivacy_ list enabled (this is true for any content or ad blocker). If you want more than a good crutch, [uMatrix](https://github.com/gorhill/uMatrix) or [HTTP Switchboard](https://github.com/gorhill/httpswitchboard#http-switchboard-for-chromium) can help: either gives you full disclosure and full control of what web pages do.
 
 ##### Settings
 
@@ -33,19 +33,19 @@ Another powerful command-line switch is:
 
 ##### Regarding EasyPrivacy
 
-Using _EasyPrivacy_ doesn't protect completely against Google Analytics.  So if you were using Adblock Edge or Adblock Plus with _EasyPrivacy_ (as [recommended by the EFF](https://www.eff.org/deeplinks/2012/04/4-simple-changes-protect-your-privacy-online)), you might have thought you were protected against Google Analytics. This is not necessarily the case.
+Using the _EasyPrivacy_ list doesn't protect completely against Google Analytics.  So if you were using Adblock Edge or Adblock Plus with the _EasyPrivacy_ list (as [recommended by the EFF](https://www.eff.org/deeplinks/2012/04/4-simple-changes-protect-your-privacy-online)), you might have thought you were protected against Google Analytics. This is not necessarily the case.
 
-uBlock protects you *more* against Google Analytics out of the box, by including _"Peter Lowe's Ad server"_ list.  Yet, given that an exception filter may exist somewhere in one of the many lists, blocking Google Analytics (or any similarly ubiquitous hostname) is not possible with preset filter lists.
+uBlock protects you *more* against Google Analytics out of the box, because it includes _"Peter Lowe's Ad server"_ list.  Yet, given that an exception filter may exist somewhere in one of the many lists, blocking Google Analytics (or any similarly ubiquitous hostname) is not possible with preset filter lists.
 
 ##### Overriding exception filters
 
-However, in [uBlock 0.5.5.0](https://github.com/chrisaljoudi/uBlock/releases/tag/0.5.5.0) a new filter option `important` was introduced that results in corresponding exception rules being ignored.
+However, in [uBlock 0.5.5.0](https://github.com/chrisaljoudi/uBlock/releases/tag/0.5.5.0), a new filter option `important` was introduced that results in corresponding exception rules being ignored.
 
 Example: Adding
 
     ||google-analytics.com^$important
 
-to _"Your filters"_ blocks Google Analytics regardless of existing exception rules. You can restrict this rule to specific domains.
+to _"Your filters"_ would block Google Analytics regardless of existing exception rules.  You could restrict this rule to specific domains.
 
 Example:
 
@@ -60,13 +60,13 @@ Examples:
 
 ##### Twitter widget
 
-It is unclear why this one is not blocked by the Fanboy Annoyance list, as that list already blocks many other twitter widget-related items.  So if you use above list, and want to block more calls to twitter, you could add the following to your filters:
+It is unclear why this one is not blocked by the Fanboy Annoyance list, as that list already blocks many other twitter widget-related items.  If you use above list, and want to block more calls to twitter, you could add the following to your filters:
 
 `||platform.twitter.com/widgets.js$third-party`
 
 ##### Gravatar (et al)
 
-Each time you visit a site which puts cute little avatar images near a commenter's name, there may be a corresponding request to the [Gravatar](https://gravatar.com) website, and the HTTP `referer` header likely contains the site you are visiting.  If you want to lower the tracking potential, you could add a filter suc as:
+Each time you visit a site which puts cute little avatar images near a commenter's name, there may be a corresponding request to the [Gravatar](https://gravatar.com) website, and the HTTP `referer` header likely contains the site you are visiting.  If you want to reduce the tracking potential, you could add a filter such as:
 
 `||gravatar.com^$third-party`
 
@@ -74,4 +74,4 @@ It is unclear if, and how often this breaks things.  But it will help prevent yo
 
 This applies to any domain which is ubiquitous enough; `gravatar.com` is just one example among many. 
 
-uMatrix or HTTP Switchboard are the easiest tools to deal with this, as blacklisting a ubiquitous domain is simply a matter of point and click.
+uMatrix or HTTP Switchboard are easy tools to deal with this, as blacklisting a ubiquitous domain is simply a matter of point and click.
