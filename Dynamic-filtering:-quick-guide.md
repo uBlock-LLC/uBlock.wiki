@@ -49,7 +49,7 @@ Sensible security- and privacy-wise: blocking all 3rd-party frames by default ev
 
 #### Important
 
-**_Dynamic filtering_ overrides _static filtering_**. This means a _block_ dynamic rule will override any existing _allow_ static filters. This means you can block with 100% certainty using dynamic filtering rules. Similarly, an _allow_ dynamic filtering rule will override any existing _block_ static filters, i.e. you can allow with 100% certainty with dynamic filtering (useful to un-break sites broken by some static filters).
+**_Dynamic filtering_ overrides _static filtering_**. This means a _block_ dynamic rule will override any existing _allow_ static filters.  This means you can block with 100% certainty using dynamic filtering rules. Similarly, an _allow_ dynamic filtering rule will override any existing _block_ static filters, i.e. you can allow with 100% certainty with dynamic filtering (useful to un-break sites broken by some static filters).
 
 Update: With the addition of strict filtering, the above is no longer accurate.  Dynamic filters will not override a strictly filtered host or domain.
 
@@ -83,7 +83,7 @@ This will prevent dynamic filtering rules to apply to anything from `youtube.com
 
 #### Important
 
-Remember that _noop_ rules bypass **only** broader dynamic filtering rules, static filtering is left completely intact, which means you won't see ads in the embedded Youtube videos.
+Remember that _noop_ rules bypass **only** broader dynamic filtering rules; static filtering is left completely intact, which means you won't see ads in the embedded Youtube videos.
 
 ***
 
@@ -101,22 +101,22 @@ Which means: do not apply any dynamically filtering rule to `youtube.com` by def
 
 **_Local_ dynamic filtering rules override _global_ ones.**
 
-In other words: **More specific dynamic filtering rules override less specific ones.** For example, dynamic filtering rules for `youtube.com` (specific) override dynamic filtering rules for `3rd-party frames` (generic).
+In other words: **More specific dynamic filtering rules override less specific ones.**  For example, dynamic filtering rules for `youtube.com` (specific) override dynamic filtering rules for `3rd-party frames` (generic).
 
 ***
 
-All dynamic rules are temporary by default: Click the padlock if you want to persist the ruleset for a specific web site.
+All dynamic rules are temporary by default: Click the padlock icon to persist the ruleset for a specific web site.
 
 ![figure 12](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-12.png)
 
-- The padlock will be visible **if and only if** there is at least one temporary rule in the pane
-- This is really the optimal way to use dynamic filtering, as using this feature is often a matter of trial and error
+- The padlock icon will be visible **if and only if** there is at least one temporary rule in the pane
+- This is the optimal way to use dynamic filtering, as using this feature is often a matter of trial and error
 - This prevents ruleset pollution: your ruleset will be only those rules which you will have explicitly persisted
 - If you <kbd>Ctrl</kbd>-click to set/unset a rule, it will be immediately persisted (<kbd>command ⌘</kbd>-click on Mac)
 
 ***
 
-We covered the _block_ and _noop_ dynamic filtering rules. What about the _allow_ rule?
+We covered the _block_ and _noop_ dynamic filtering rules.  What about the _allow_ rule?
 
 The dynamic filtering _allow_ rule is most useful to un-break sites broken by some static filters.
 
@@ -124,13 +124,13 @@ The dynamic filtering _allow_ rule is most useful to un-break sites broken by so
 
 ![figure 10](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-10.png)
 
-The content of the dynamic filtering pane makes it clear that there is a static filter somewhere blocking network requests to `boldchat.com`. Turned out there was static filter `boldchat.com` in _"Peter Lowe's Ad Server"_ list.
+The content of the dynamic filtering pane makes it clear that there is a static filter somewhere blocking network requests to `boldchat.com`.  It turned out there was static filter `boldchat.com` in _"Peter Lowe's Ad Server"_ list.
 
 Using a local  _allow_ dynamic filtering rule fixes the breakage:
 
 ![figure 11](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-11.png)
 
-It is easier for a user to point-and-click for a quick fix then to actually craft an exception static filter like `@@||boldchat.com$~third-party` and force a reload of all static filters (big memory churning).
+It is easier for a user to point-and-click for a quick fix then to actually craft an exception static filter like `@@||boldchat.com$~third-party` and force a reload of all static filters (which results in significant memory churning).
 
 <sup>[Another example](https://www.youtube.com/watch?v=8bzB6tESynM) of un-breaking a site.</sup>
 ***
