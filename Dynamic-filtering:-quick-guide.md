@@ -2,7 +2,7 @@
 
 ***
 
-Dynamic filtering pane ([available only in _Advanced Mode_](https://github.com/chrisaljoudi/uBlock/wiki/Advanced-Mode)):
+Dynamic filtering pane (available only in [_Advanced Mode_](https://github.com/chrisaljoudi/uBlock/wiki/Advanced-Mode)):
 
 ![figure 1](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/img/df-qg-01.png)
 
