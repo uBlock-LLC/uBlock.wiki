@@ -29,6 +29,6 @@
     - [Counterpoint: Who care about efficiency, I have 8 GB and/or a quad-core CPU](https://github.com/chrisaljoudi/uBlock/wiki/Who-cares-about-efficiency,-I-have-8-GB-and%7Cor-a-quad-core-CPU)
     - [Counterpoints: Other](https://github.com/chrisaljoudi/uBlock/wiki/Counterpoints)
 - [uBlock and others: Blocking ads, trackers, malware](https://github.com/chrisaljoudi/uBlock/wiki/uBlock-and-others:-Blocking-ads,-trackers,-malware)
-- [Videos showing side-by-side comparison of the load speed of complex sites](https://github.com/chrisaljoudi/uBlock/wiki/Videos-documenting-side-by-side-load-speed-comparisons-of-complex-sites)
+- [Videos documenting side-by-side load speed comparisons of a complex site](https://github.com/chrisaljoudi/uBlock/wiki/Videos-documenting-side-by-side-load-speed-comparisons-of-a-complex-site)
 - [Answers to some web store reviews](https://github.com/chrisaljoudi/uBlock/wiki/Answers-to-some-web-store-reviews)
 - [What uBlock can and cannot (currently) do](https://github.com/chrisaljoudi/uBlock/wiki/What-uBlock-can-and-can-not-(currently)-do)
