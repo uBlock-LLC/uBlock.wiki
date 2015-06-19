@@ -17,17 +17,15 @@ The `$document` filter option is not supported, see [issue #405](https://github.
 **Note:** Not supporting the `$document` filter option has **nothing** to do with uBlock being more efficient than ABP.  It was a principle thing: the purpose of the `$document` filter option was seen as a way to disable a blocker on a specific site.  Need supporting documentation if this is the only use the `$document` filter option.
 
 #### "ABP has all the features uBlock has!"
-uBlock currently offers you more:
+uBlock offers you many features ABP currently does not have:
 
-- [Extends the filter syntax](https://github.com/chrisaljoudi/uBlock/wiki/Filter-syntax-extensions).
+- [Extended filter syntax](https://github.com/chrisaljoudi/uBlock/wiki/Filter-syntax-extensions).
 - [Local mirroring](https://github.com/chrisaljoudi/uBlock/wiki/Experimental-features#privacy-exposure-reduction-local-mirroring), a currently experimental but promising feature.
 - [Dynamic filtering](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering), the ability to point-and-click to filter on/off `script` and `iframe` tags, on a 1st- or 3rd-party basis.  This is a [key feature](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering---examples) of uBlock.
-- Element picker is more modern.
-- Let you select most common filter lists out of the box, without the need to import them first.
-- Supports hosts files (hostnames are translated into the equivalent of `||www.example.com^`).
+- Support of hosts files (hostnames are translated into the equivalent of `||www.example.com^`).
 - Ability to whitelist a single web page, or a whole section of a web site.
-- Ability to not load cosmetic filters (saves lot of memory), but this currently is applied to custom filters as well, which may not be ideal.
-- Ability to quickly determine how many hosts are connected and how many are blocked.  These are very important features.
+- Ability to not load cosmetic filters (saves a lot of memory), but this currently is applied to custom filters as well, which may not be ideal.
+- Ability to quickly determine how many hosts are connected and how many are blocked.  These are both very important features.
 
 #### "uBlock has a smaller memory footprint than Ghostery or Disconnect."
 
