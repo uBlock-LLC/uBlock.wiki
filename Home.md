@@ -10,8 +10,12 @@
 - [Memory footprint: what happens inside uBlock after installation](https://github.com/chrisaljoudi/uBlock/wiki/Memory-footprint:-what-happens-inside-uBlock-after-installation)
 - [About a CSS selector containing "www.faceporn.net"](https://github.com/chrisaljoudi/uBlock/wiki/About-a-CSS-selector-containing-%22www.faceporn.net%22)
 - [How to whitelist a web site](https://github.com/chrisaljoudi/uBlock/wiki/How-to-whitelist-a-web-site)
-- Install from [Mozilla Add-ons for Firefox](https://addons.mozilla.org/firefox/addon/ublock/), [Chrome store](https://chrome.google.com/webstore/detail/ublock/epcnnfbjfcgphgdmggkamkmgojdagdnn), [Opera store](https://addons.opera.com/en-gb/extensions/details/ublock/), or [manually](https://github.com/chrisaljoudi/uBlock/tree/master/dist#install).
-    - [Answers to some web store reviews](https://github.com/chrisaljoudi/uBlock/wiki/Answers-to-some-web-store-reviews)
+- Install from
+    - [Mozilla Add-ons for Firefox](https://addons.mozilla.org/firefox/addon/ublock/)
+    - [Chrome store](https://chrome.google.com/webstore/detail/ublock/epcnnfbjfcgphgdmggkamkmgojdagdnn)
+    - [Opera store](https://addons.opera.com/en-gb/extensions/details/ublock/)
+    - [Manually](https://github.com/chrisaljoudi/uBlock/tree/master/dist#install)
+- [Answers to some web store reviews](https://github.com/chrisaljoudi/uBlock/wiki/Answers-to-some-web-store-reviews)
 - [Privacy issues](https://github.com/chrisaljoudi/uBlock/wiki/Privacy-issues)
 - [Filter syntax extensions](https://github.com/chrisaljoudi/uBlock/wiki/Filter-syntax-extensions)
 - [Dynamic filtering](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering)
