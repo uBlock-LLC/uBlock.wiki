@@ -15,7 +15,6 @@
 - [Memory footprint: what happens inside uBlock after installation](https://github.com/chrisaljoudi/uBlock/wiki/Memory-footprint:-what-happens-inside-uBlock-after-installation)
 - [About a CSS selector containing "www.faceporn.net"](https://github.com/chrisaljoudi/uBlock/wiki/About-a-CSS-selector-containing-%22www.faceporn.net%22)
 - [How to whitelist a web site](https://github.com/chrisaljoudi/uBlock/wiki/How-to-whitelist-a-web-site)
-- [Answers to some web store reviews](https://github.com/chrisaljoudi/uBlock/wiki/Answers-to-some-web-store-reviews)
 - [Privacy issues](https://github.com/chrisaljoudi/uBlock/wiki/Privacy-issues)
 - [Filter syntax extensions](https://github.com/chrisaljoudi/uBlock/wiki/Filter-syntax-extensions)
 - [Dynamic filtering](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering)
@@ -31,4 +30,5 @@
     - [Counterpoints: Other](https://github.com/chrisaljoudi/uBlock/wiki/Counterpoints)
 - [uBlock and others: Blocking ads, trackers, malware](https://github.com/chrisaljoudi/uBlock/wiki/uBlock-and-others:-Blocking-ads,-trackers,-malware)
 - [Videos showing side-by-side comparison of the load speed of complex sites](https://github.com/chrisaljoudi/uBlock/wiki/Videos-documenting-side-by-side-load-speed-comparisons-of-complex-sites)
+- [Answers to some web store reviews](https://github.com/chrisaljoudi/uBlock/wiki/Answers-to-some-web-store-reviews)
 - [What uBlock can and cannot (currently) do](https://github.com/chrisaljoudi/uBlock/wiki/What-uBlock-can-and-can-not-(currently)-do)
