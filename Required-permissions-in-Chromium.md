@@ -16,7 +16,7 @@ This is required to:
 - Detect when a tab is added or removed
 - Update the toolbar icon badge
 - Flush internal data structures from memory
-- Determine which tab is currently active (to fill popup menu with associated stats/settings)
+- Determine which tab is currently active (to fill the popup menu with stats and settings)
 - Inject the element picker script
 - Implement the popup-blocker
 
