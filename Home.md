@@ -20,7 +20,7 @@
 - [Dynamic filtering](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering)
 - [Tips and tricks](https://github.com/chrisaljoudi/uBlock/wiki/Tips-and-tricks)
 - [uBlock vs. ABP: efficiency compared](https://github.com/chrisaljoudi/uBlock/wiki/uBlock-vs.-ABP:-efficiency-compared)
-    - [Own memory usage: benchmarks over time](https://github.com/chrisaljoudi/uBlock/wiki/Own-memory-usage:-benchmarks-over-time)
+    - [Extension memory usage: benchmarks over time](https://github.com/chrisaljoudi/uBlock/wiki/Extension-memory-usage:-benchmarks-over-time)
     - [Contributed memory usage: benchmarks over time](https://github.com/chrisaljoudi/uBlock/wiki/Contributed-memory-usage:-benchmarks-over-time)
 - Myths and counterpoints
     - [Myth: uBlock consumes over 80MB](https://github.com/chrisaljoudi/uBlock/wiki/Myth:-uBlock-consumes-over-80MB)
