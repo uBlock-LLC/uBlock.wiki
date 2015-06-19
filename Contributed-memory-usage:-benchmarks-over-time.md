@@ -1,8 +1,8 @@
-Just a place for me to keep track of contributed memory to web pages over time.  I consider the contributed memory to web pages to be more important than the own memory footprint. Unfortunately it is not possible for a user to see how much memory overhead an extension contributes to a web page, without running a benchmark like the one here. Keep in mind the results here are only for **one simple web page.**
+The contributed memory to web pages is often more important than the memory footprint of the extension itself.  Unfortunately, it is not possible for a user to see how much memory overhead an extension contributes to a web page, without running a benchmark like the one here.  Keep in mind the results here are only for **one simple web page.**
 
-Using [Acid Test 3](http://acid3.acidtests.org/), a rather simple web page, with embedded `iframes`. Web page was opened in a new tab for each extension (important), after a browser restart.
+Using [Acid Test 3](http://acid3.acidtests.org/), a rather simple web page, with embedded `iframes`.  The web page was opened in a new tab for each extension (important), after a browser restart.
 
-Each extension tested alone, with no other extension enabled.  Browser left on idle for more than 1 minute to ensure web page memory was garbage collected.
+Each extension was tested alone, with no other extensions enabled.  The browser was left idle for more than 1 minute to ensure the web page memory was garbage collected.
 
 The following steps were added for benchmarks dated December 2014 and later:
 
@@ -12,7 +12,7 @@ The following steps were added for benchmarks dated December 2014 and later:
 1. Wait a few seconds
 1. Repeat all above steps until the memory footprint of the Acid Test tab stops decreasing
 
-I found this was now necessary as it appears Chromium's garbage collector has become rather lazy. The above steps forces it into action.
+This was necessary as it appears Chromium's garbage collector has become rather lazy.  The above steps forces it into action.
 
 ### 24 December 2014
 
@@ -60,4 +60,4 @@ Adblock Plus:<br>
 
 Observations:
 
-Last time I ran this benchmark [was on Chromium 34 64-bit](https://github.com/chrisaljoudi/uBlock/wiki/%C2%B5Block-vs.-ABP:-efficiency-compared#added-memory-footprint-to-web-pages), and it does appear that Chromium 37 is causing web pages to consume more memory -- reference result went from ~17 MB to ~22 MB.
+Last time anyone ran this benchmark [was on Chromium 34 64-bit](https://github.com/chrisaljoudi/uBlock/wiki/%C2%B5Block-vs.-ABP:-efficiency-compared#added-memory-footprint-to-web-pages), and it does appear that Chromium 37 is causing web pages to consume more memory -- the reference result went from ~17 MB to ~22 MB.
