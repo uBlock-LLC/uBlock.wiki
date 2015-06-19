@@ -26,5 +26,5 @@
     - [Counterpoints: Other](https://github.com/chrisaljoudi/uBlock/wiki/Counterpoints)
 - [uBlock and others: Blocking ads, trackers, malware](https://github.com/chrisaljoudi/uBlock/wiki/uBlock-and-others:-Blocking-ads,-trackers,-malware)
 - [About "This other extension reports more stuff blocked!"](https://github.com/chrisaljoudi/uBlock/wiki/About-%22This-other-extension-reports-more-stuff-blocked!%22)
-- [Videos showing side-by-side comparison of the load speed of complex sites](https://github.com/chrisaljoudi/uBlock/wiki/Various-videos-showing-side-by-side-comparison-of-the-load-speed-of-complex-sites)
+- [Videos showing side-by-side comparison of the load speed of complex sites](https://github.com/chrisaljoudi/uBlock/wiki/Videos-documenting-side-by-side-load-speed-comparisons-of-complex-sites)
 - [What uBlock can and cannot (currently) do](https://github.com/chrisaljoudi/uBlock/wiki/What-uBlock-can-and-can-not-(currently)-do)
