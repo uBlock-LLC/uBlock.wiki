@@ -8,6 +8,6 @@ Videos available for download at <https://github.com/chrisaljoudi/uBlock/tree/ma
 
 [![ABP vs uBlock](http://img.youtube.com/vi/SzJr4hmPlgQ/0.jpg)](https://www.youtube.com/watch?v=SzJr4hmPlgQ)
 
-#### CPU usage when running reference benchmark
+#### CPU usage during reference benchmark
 
 [![ABP vs uBlock](http://img.youtube.com/vi/X8tGAPYLGtI/0.jpg)](https://www.youtube.com/watch?v=X8tGAPYLGtI)
