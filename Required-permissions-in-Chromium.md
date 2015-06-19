@@ -1,22 +1,22 @@
-### "Access your data on all web sites"
+### Access your data on all web sites
 
-This is necessary to:
-- Inspect all net requests so that they can be canceled if needed.
+This is required to:
+- Inspect all net requests so they can be canceled if needed.
     - Only on http and https URL addresses.
 
 See code:
 
 - [chrome.webRequest](https://github.com/chrisaljoudi/uBlock/search?q=%22chrome.webRequest%22&type=Code)
 
-### "Access your tabs and browsing activity"
+### Access your tabs and browsing activity
 
-This is necessary to:
+This is required to:
 
-- Create new tabs (when you click on a filter list, to see its content)
-- Detect when a tab is added or removed:
-- Update badge
-- Flush from memory internal data structures
-- Find out which tab is currently active (to fill popup menu with associated stats/settings)
+- Create new tabs (when clicking on a filter list, to see its content)
+- Detect when a tab is added or removed
+- Update the toolbar icon badge
+- Flush internal data structures from memory
+- Determine which tab is currently active (to fill popup menu with associated stats/settings)
 - Inject the element picker script
 - Implement the popup-blocker
 
