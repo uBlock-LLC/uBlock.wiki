@@ -26,7 +26,7 @@
     - [Myth: uBlock consumes over 80MB](https://github.com/chrisaljoudi/uBlock/wiki/Myth:-uBlock-consumes-over-80MB)
     - [Myth: uBlock is just slightly less resource intensive than Adblock Plus](https://github.com/chrisaljoudi/uBlock/wiki/Myth:-uBlock-is-just-slightly-less-resource-intensive-than-Adblock-Plus)
     - [Myth: This other extension blocks more stuff!](https://github.com/chrisaljoudi/uBlock/wiki/Myth:-This-other-extension-blocks-more-stuff!)
-    - [Counterpoint: Who care about efficiency, I have 8 GB and/or a quad-core CPU](https://github.com/chrisaljoudi/uBlock/wiki/Who-cares-about-efficiency,-I-have-8-GB-and%7Cor-a-quad-core-CPU)
+    - [Counterpoint: Who care about efficiency, I have a fast CPU and a lot of RAM](https://github.com/chrisaljoudi/uBlock/wiki/Who-cares-about-efficiency,-I-have-a-fast-CPU-and-a-lot-of-RAM)
     - [Counterpoints: Other](https://github.com/chrisaljoudi/uBlock/wiki/Counterpoints)
 - [uBlock and others: Blocking ads, trackers, malware](https://github.com/chrisaljoudi/uBlock/wiki/uBlock-and-others:-Blocking-ads,-trackers,-malware)
 - [Videos documenting side-by-side load speed comparisons of a complex site](https://github.com/chrisaljoudi/uBlock/wiki/Videos-documenting-side-by-side-load-speed-comparisons-of-a-complex-site)
