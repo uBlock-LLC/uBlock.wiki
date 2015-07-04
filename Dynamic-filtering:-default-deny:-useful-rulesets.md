@@ -179,6 +179,10 @@ Reminder: the `noop` rule action means that network requests will not be filtere
     lifehacker.com kinja-static.com * noop
     lifehacker.com kinja.com * noop
 
+    # lifehacker.com.au
+    www.lifehacker.com.au alluremedia.com.au * noop
+    www.lifehacker.com.au kinja-img.com * noop
+
     # linkedin.com
     www.linkedin.com licdn.com * noop
 
