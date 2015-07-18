@@ -31,7 +31,7 @@ These rules may apply everywhere, or be specific to a web site.  For example, bl
 - `* * 3p-frame block`. This rule translates to "globally block 3rd-party frames".
 - `wired.com * image block` means "block images from all origins when visiting a web page on wired.com".
 
-**_NOTE:_ With type-based rules, the destination hostname is **always** `*`, meaning "from anywhere".**
+**NOTE:** With type-based rules, the destination hostname is _always_ `*`, meaning "from anywhere".
 
 
 ### Hostname-based rules
