@@ -10,8 +10,10 @@ A dynamic filtering rule consists of four components:
 
  1. **`source-hostname`** corresponds to the hostname of the URL of _the web page in the browser_
  2. **`destination-hostname`** corresponds to the hostname from the URL of _a remote resource which the web page is fetching_ (or trying to)
- 3. **`request-type`** is the type of the fetched resource; a request can be blocked, allowed, or ignored
+ 3. **`request-type`** is the type of the fetched resource 
+    - `*`, `image`, `3p`, `inline-script`, `1p-script`, `3p-script`, or `3p-frame` (see below for descriptions)
  4. **`action`** specifies what to do when a request matches the previous three components
+    - `block`, `allow`, or `noop` (see below for descriptions)
 
 
 ### Type-based rules
