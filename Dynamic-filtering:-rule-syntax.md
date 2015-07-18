@@ -20,18 +20,20 @@ Type-based rules are used to filter specific types of request on a web page. The
 
 - `*`: any type of request
 - `image`: images
-- `3p`: any request which is a 3rd-party to the web page
-- `inline-script`: inline script tags, i.e. scripts embedded in the main document
-- `1p-script`: 1st-party scripts, i.e. scripts which are pulled from the same domain name of the current web page
-- `3p-script`: 3rd-party scripts, i.e. scripts which are pulled from a different domain name than that of the current web page
-- `3p-frame`: 3rd-party frames, i.e. frames elements which are pulled from a different domain name than that of current web page
+- `3p`: any requests which are 3rd-party to the web page
+- `inline-script`: inline script tags (scripts embedded in the main document)
+- `1p-script`: 1st-party scripts (scripts which are pulled from the same domain name of the current web page)
+- `3p-script`: 3rd-party scripts (scripts which are pulled from a different domain name than that of the current web page)
+- `3p-frame`: 3rd-party frames (frames elements which are pulled from a different domain name than that of current web page)
 
-These rules may apply everywhere, or be specific to a web site.  For example, blocking 3rd-party frames is a very good habit security-wise:
+These rules may apply everywhere, or be specific to a web site.  
+
+For example, blocking 3rd-party frames is a very good habit security-wise:
 
 - `* * 3p-frame block`. This rule translates to "globally block 3rd-party frames".
 - `wired.com * image block` means "block images from all origins when visiting a web page on wired.com".
 
-**NOTE:** With type-based rules, the destination hostname is _always_ `*`, meaning "from anywhere".
+**NOTE:** With type-based rules, the `destination-hostname` is _always_ `*`, meaning "from anywhere".
 
 
 ### Hostname-based rules
