@@ -8,45 +8,40 @@ A dynamic filtering rule consists of four components:
 
 `source-hostname destination-hostname request-type action`
 
- 1. `source-hostname` corresponds to the hostname of the URL of _the web page in the browser_
- 2. `destination hostname` corresponds to the hostname from the URL of _a remote resource which the web page is fetching_ (or trying to)
- 3. `request type` is the type of the fetched resource; a request can be blocked, allowed, or ignored
- 4. `action` specifies what to do when a request matches the previous three components
+ 1. **`source-hostname`** corresponds to the hostname of the URL of _the web page in the browser_
+ 2. **`destination-hostname`** corresponds to the hostname from the URL of _a remote resource which the web page is fetching_ (or trying to)
+ 3. **`request-type`** is the type of the fetched resource; a request can be blocked, allowed, or ignored
+ 4. **`action`** specifies what to do when a request matches the previous three components
 
 
 ### Type-based rules
 
-Type-based rules are used to filter specific types of request on a web page. There are seven types of requests which can be dynamically filtered:
+Type-based rules are used to filter specific types of request on a web page. These rules may apply everywhere, or be specific to a web site.  All type-based rules have a `destination-hostname` of `*`, meaning "from anywhere".
+
+There are seven types of requests which can be dynamically filtered:
 
 - `*`: any type of request
 - `image`: images
-- `3p`: any requests which are 3rd-party to the web page
+- `3p`: any requests that are 3rd-party to the web page
 - `inline-script`: inline script tags (scripts embedded in the main document)
-- `1p-script`: 1st-party scripts (scripts which are pulled from the same domain name of the current web page)
-- `3p-script`: 3rd-party scripts (scripts which are pulled from a different domain name than that of the current web page)
-- `3p-frame`: 3rd-party frames (frames elements which are pulled from a different domain name than that of current web page)
-
-These rules may apply everywhere, or be specific to a web site.  
+- `1p-script`: 1st-party scripts (scripts from the same domain name of the current web page)
+- `3p-script`: 3rd-party scripts (scripts from a different domain name than that of the current web page)
+- `3p-frame`: 3rd-party frames (frame elements from a different domain name than that of current web page)
 
 For example, blocking 3rd-party frames is a very good habit security-wise:
 
 - `* * 3p-frame block`. This rule translates to "globally block 3rd-party frames".
 - `wired.com * image block` means "block images from all origins when visiting a web page on wired.com".
 
-**NOTE:** With type-based rules, the `destination-hostname` is _always_ `*`, meaning "from anywhere".
-
 
 ### Hostname-based rules
 
-Hostname-based rules are used to filter network resources according to their origin; that is, according to which remote server a resource is pulled.  
+Hostname-based rules filter network resources according to their origin (i.e. according to which remote server a resource is pulled from).  Hostname-based rules only apply when visiting a specific web site. All hostname-based rules have a `request-type` of `*`, meaning the rule will apply to all types of requests.
 
-Hostname-based rules have a higher specificity than type-based rules. Thus, hostname-based rules always override type-based rules when a network request matches both a type- and a hostname- based rule.
+Hostname-based rules are more specific than type-based rules. Thus, hostname-based rules always override type-based rules when a network request matches both a type- and a hostname- based rule.
 
-With hostname-based rules, the type is always `*`, meaning the rule will apply to all types of requests.
+For example, consider the rules `* disqus.com * block` (which means "globally block all net requests to `disqus.com`") and `wired.com disqus.com * noop` (which means "do not apply dynamic filtering to net requests to `disqus.com` when visiting a page on `wired.com`").  Since the second rule is more specific, it will override the global blocking of `disqus.com` everywhere.
 
-For example, `* disqus.com * block` means "globally block all net requests to `disqus.com`".
-
-As with type-based rules, hostname-based rules only apply when visiting a specific web site. For example,  `wired.com disqus.com * noop` means "do not apply dynamic filtering to net requests to `disqus.com` when visiting a page on `wired.com`." Since this last rule is more specific than the previous one, it will override the global blocking of `disqus.com` everywhere.
 
 ### Actions
 
