@@ -42,7 +42,12 @@ Hostname-based rules filter network resources according to their origin (i.e. ac
 
 Hostname-based rules are more specific than type-based rules. Thus, hostname-based rules always override type-based rules when a network request matches both a type- and a hostname- based rule.
 
-For example, consider the rules `* disqus.com * block` (which means "globally block all net requests to `disqus.com`") and `wired.com disqus.com * noop` (which means "do not apply dynamic filtering to net requests to `disqus.com` when visiting a page on `wired.com`").  Since the second rule is more specific, it will override the global blocking of `disqus.com` everywhere.
+For example, consider the following rules: 
+
+- `* disqus.com * block` (which means "globally block all net requests to `disqus.com`"), and 
+- `wired.com disqus.com * noop` (which means "do not apply dynamic filtering to net requests to `disqus.com` when visiting a page on `wired.com`").  
+
+Since the second rule is more specific, it will override the global blocking of `disqus.com` everywhere.
 
 
 ### Actions
