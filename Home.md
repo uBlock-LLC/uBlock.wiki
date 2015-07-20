@@ -19,6 +19,7 @@
 - [Filter syntax extensions](https://github.com/chrisaljoudi/uBlock/wiki/Filter-syntax-extensions)
 - [Dynamic filtering](https://github.com/chrisaljoudi/uBlock/wiki/Dynamic-filtering)
 - [Tips and tricks](https://github.com/chrisaljoudi/uBlock/wiki/Tips-and-tricks)
+    - [Element picker](https://github.com/chrisaljoudi/uBlock/wiki/Element-picker)
 - [uBlock vs. ABP: efficiency compared](https://github.com/chrisaljoudi/uBlock/wiki/uBlock-vs.-ABP:-efficiency-compared)
     - [Extension memory usage: benchmarks over time](https://github.com/chrisaljoudi/uBlock/wiki/Extension-memory-usage:-benchmarks-over-time)
     - [Contributed memory usage: benchmarks over time](https://github.com/chrisaljoudi/uBlock/wiki/Contributed-memory-usage:-benchmarks-over-time)
