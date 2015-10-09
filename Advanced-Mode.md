@@ -24,7 +24,7 @@ Dynamic filtering ([quick guide](https://github.com/chrisaljoudi/uBlock/wiki/Dyn
 
 Novice users could easily mess up uBlock's filtering with dynamic filtering, so it is not available by default.
 
-On the other hand, if you are familiar with [RequestPolicy](https://www.requestpolicy.com/), then you should have no problem dealing with dynamic filtering.
+On the other hand, if you are familiar with [RequestPolicy](https://requestpolicycontinued.github.io/), then you should have no problem dealing with dynamic filtering.
 
 **Important note:** The dynamic filtering engine is completely turned off when you uncheck the setting _"I am an advanced user"_. Your dynamic filtering rules are kept intact, in case you re-enable _Advanced Mode_ at a later time.
 
