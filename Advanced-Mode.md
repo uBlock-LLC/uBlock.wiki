@@ -6,7 +6,7 @@
 <table><tr><td width="130" align="center">
 <img src="http://i.imgur.com/3kJFgHX.jpg" float="right" width="96" height="96">
 </td><td>
-<p><b>Before enabling <i>Advanced Mode</i>, please read all the documentation. This is important.</b></p>
+<p><b>Before enabling <i>Advanced Mode</i>, please read [all the documentation](https://github.com/chrisaljoudi/uBlock/wiki). This is important.</b></p>
 
 <p>If you use advanced features without fully understanding them, uBlock <i>probably <b>will</b></i>
 behave in ways unexpected to you.
