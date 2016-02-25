@@ -1,3 +1,5 @@
+# Use [https://github.com/gorhill/uBlock](https://github.com/gorhill/uBlock)
+
 - [Chinese translation of this wiki: 中文](https://github.com/fang5566/uBlock/wiki/Home)
 - Install uBlock from
     - [Mozilla Add-ons for Firefox](https://addons.mozilla.org/firefox/addon/ublock/)
