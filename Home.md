@@ -1,4 +1,14 @@
-# Use [https://github.com/gorhill/uBlock](https://github.com/gorhill/uBlock)
+This version of uBlock is no longer under development.
+
+Consider using uBlock Origin or another adblocker.
+
+uBlock Origin: https://github.com/gorhill/uBlock
+
+Other adblockers and privacy tools:
+* https://www.privacytools.io
+* https://prism-break.org/en/all/#web-browser-addons
+
+---
 
 - [Chinese translation of this wiki: 中文](https://github.com/fang5566/uBlock/wiki/Home)
 - Install uBlock from
