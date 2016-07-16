@@ -1,1 +1,0 @@
-[Wiki home](https://github.com/chrisaljoudi/uBlock/wiki/)
