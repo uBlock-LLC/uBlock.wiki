@@ -1,3 +1,17 @@
+**This version of uBlock is no longer under development.**
+
+Consider using uBlock Origin or another adblocker.
+
+**uBlock Origin**: https://github.com/gorhill/uBlock
+
+Other adblockers and privacy tools:
+* https://www.privacytools.io
+* https://prism-break.org/en/all/#web-browser-addons
+
+Please note that donations sought on https://ublock.org/ are _not_ benefiting uBlock Origin developers.
+
+---
+
 [![Vim test](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/benchmarks/vim-test-abp-vs-ublock.png)](https://raw.githubusercontent.com/chrisaljoudi/uBlock/master/doc/benchmarks/vim-test-abp-vs-ublock.png)<br><sup>Infamous VIM test: ABP 1,900 MB vs. uBlock 392 MB. Firefox 35 64-bit. ABP systematically adds around 3.5 MB per page **and per-frame** on a page, when using only _EasyList_.</sup>
 
 #### Setup
