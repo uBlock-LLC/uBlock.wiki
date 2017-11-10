@@ -1,4 +1,4 @@
-This version of uBlock is no longer under development.
+**This version of uBlock is no longer under development.**
 
 Consider using uBlock Origin or another adblocker.
 
@@ -8,7 +8,7 @@ Other adblockers and privacy tools:
 * https://www.privacytools.io
 * https://prism-break.org/en/all/#web-browser-addons
 
-Please note that donations sought on https://ublock.org/ are _not_ benefiting uBlock Origin developers.
+Please note that donations sought on ublock.org are [_not_ benefiting uBlock Origin developers](https://github.com/gorhill/uBlock/wiki/uBlock-Origin-is-completely-unrelated-to-the-web-site-ublock.org).
 
 ---
 
